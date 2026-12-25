@@ -21,6 +21,11 @@ Atlas Cloud is the documented default on that basis. Its model catalogue also
 determines which profiles are reachable, which is why the first profiles in this
 skill are for models in that catalogue.
 
+Any other aggregator satisfies the same two reasons if it exposes the target
+model. One profile here was measured on MartLLM for that purpose: its catalogue
+reaches a model the default does not list, so the profile exists only for that
+model.
+
 For direct-vendor routes, the compile step is unchanged — only the addressing
 syntax and the submit call differ.
 
