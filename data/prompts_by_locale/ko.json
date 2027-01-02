@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "ko",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "손바닥의 나침반에서 일출 능선까지 한 번에 뒤로 빠지기",
+    "description": "펼친 손바닥의 황동 나침반에서 일출 능선의 등산객까지, 8초 동안 이어지는 연속 돌리 백. 0.8초에는 나침반이 전경을 채우고, 7.2초에는 등산객이 산 앞에서 작아지며, 마지막 와이드 샷은 안정되게 멈춘다.",
+    "prompt": "펼친 손바닥 위 황동 나침반의 클로즈업으로 시작한 뒤, 카메라를 뒤로 빼며 일출 능선 위의 등산객을 보여 준다. 하나의 연속된 움직임으로 안정된 와이드 샷에서 끝난다. 바람, 멀리 새소리.",
+    "category": "원테이크 촬영",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "ko",
+    "featured": false
   }
 ]

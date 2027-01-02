@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "ru",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "От латунного компаса к гребню на рассвете одним непрерывным отъездом",
+    "description": "Непрерывный восьмисекундный отъезд от латунного компаса на открытой ладони к туристу на гребне на рассвете. На 0,8 с компас заполняет передний план; на 7,2 с турист мал на фоне гор, и финальный общий план замирает.",
+    "prompt": "Начни с крупного плана латунного компаса на открытой ладони, затем отъедь назад, чтобы показать туриста на гребне на рассвете. Одно непрерывное движение, которое заканчивается устойчивым общим планом. Ветер, далёкие птицы.",
+    "category": "Съёмка одним дублем",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "ru",
+    "featured": false
   }
 ]

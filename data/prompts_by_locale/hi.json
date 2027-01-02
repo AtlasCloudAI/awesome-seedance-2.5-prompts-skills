@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "hi",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "खुली हथेली के पीतल के कंपास से सूर्योदय की पहाड़ी तक एक निरंतर पुलबैक",
+    "description": "खुली हथेली में पीतल के कंपास से सूर्योदय की चोटी पर खड़े हाइकर तक आठ सेकंड का एक निरंतर डॉली बैक। 0.8 सेकंड पर कंपास अग्रभूमि भरता है; 7.2 सेकंड पर हाइकर पहाड़ों के सामने छोटा है, और अंतिम वाइड शॉट स्थिर होकर रुकता है।",
+    "prompt": "खुली हथेली में एक पीतल के कंपास के क्लोज़-अप से शुरू करें, फिर डॉली बैक करके सूर्योदय में पहाड़ी पर एक हाइकर दिखाएँ। एक निरंतर गति जो स्थिर वाइड शॉट पर समाप्त हो। हवा, दूर के पक्षी।",
+    "category": "वन-टेक सिनेमैटोग्राफी",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "hi",
+    "featured": false
   }
 ]

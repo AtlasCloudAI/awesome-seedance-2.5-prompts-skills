@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "nl",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Van een koperen kompas naar een bergrug bij zonsopkomst in één doorlopende terugtrekking",
+    "description": "Een doorlopende dolly terug van acht seconden, van een koperen kompas in een open handpalm naar een wandelaar op een bergrug bij zonsopkomst. Op 0,8 s vult het kompas de voorgrond; op 7,2 s is de wandelaar klein tegen de bergen en het laatste totaalshot komt tot rust.",
+    "prompt": "Begin dicht op een koperen kompas in een open handpalm en dolly dan terug om een wandelaar op een bergrug bij zonsopkomst te tonen. Eén doorlopende beweging die eindigt op een stabiel totaalshot. Wind, verre vogels.",
+    "category": "One-take-cinematografie",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "nl",
+    "featured": false
   }
 ]

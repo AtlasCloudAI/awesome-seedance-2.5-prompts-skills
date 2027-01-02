@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Gaya iklan cerah dan berwarna-warni dengan biskuit buah sebagai bintang utama, d
 
 
 - [`Match-Cut & Efek Kreatif`](#category-1): **1**
-- [`Sinematografi Satu Pengambilan`](#category-2): **1**
+- [`Sinematografi Satu Pengambilan`](#category-2): **2**
 - [`Referensi Multi-Gambar`](#category-3): **3**
 - [`Penyuntingan Video`](#category-4): **2**
 - [`Tutorial Berpanduan Referensi`](#category-5): **1**
@@ -468,7 +468,7 @@ Sebuah film pendek sinematik match-cut bertempo cepat yang tersinkron dengan bea
 
 <a id="category-2"></a>
 
-### Sinematografi Satu Pengambilan (1)
+### Sinematografi Satu Pengambilan (2)
 
 ### No. 1: Mekanisme Jam Steampunk — Satu Pengambilan 30 Detik
 
@@ -488,6 +488,26 @@ Sekuens 3D miniatur steampunk berdurasi 30 detik dengan gerak kamera mengorbit d
 
 ```text
 Sebuah sekuens motion-graphics 3D kelas atas yang sangat sinematik berdurasi 30 detik bergaya steampunk halus dan miniatur vintage, dengan gerak kamera mengorbit yang mengalir kontinu dan menembus objek. [0-10s] Close-up makro wajah jam kuningan antik yang terbuka lapis demi lapis menjadi cincin-cincin roda gigi berputar yang saling bertautan dan kabut volumetrik. Kamera menembus turun melewati roda-roda gigi; sebuah ornithopter mekanis berputar naik dari ngarai miniatur berisi tumpukan buku tua lapuk. [10-20s] Kamera meluncur maju mengikuti ornithopter, menembus mulus ke dalam zoetrope kuningan berukir yang berputar cepat memproyeksikan cahaya kuda mekanis yang berlari kencang. Cahaya itu melompat keluar dan adegan menjadi kereta gantung kuningan yang melayang di atas rel tembaga berkilau menembus hutan roda gigi, dimandikan cahaya golden-hour yang sinematik. [20-30s] Kamera menyapu turun dengan anggun; di bawah muncul kapal layar kayu bermekanisme jam yang indah membelah ombak biru tua bertekstur kaca, yang berubah menjadi bulan raksasa berpendar dengan siluet para penjelajah pembawa lentera menyusuri punggung bukit berurat kristal di bawah bintang-bintang. Kamera berputar mulus kembali menembus awan halus menuju wajah jam kuningan yang berdetak. Tekstur mekanis hiperrealistis, nuansa kuningan dan emas yang kaya, kedalaman bidang dangkal sinematik, gerak kamera tembus yang halus dan mulus, atmosfer petualangan fantastis yang epik.
+```
+
+### No. 2: Dari kompas kuningan ke punggungan matahari terbit dalam satu tarikan mundur
+
+- **Category:** `Sinematografi Satu Pengambilan`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `id`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Dolly mundur terus-menerus selama delapan detik, dari kompas kuningan di telapak tangan terbuka ke pendaki di punggungan saat matahari terbit. Pada 0,8 d kompas mengisi latar depan; pada 7,2 d pendaki kecil di depan pegunungan, dan bidikan lebar akhir berhenti stabil.
+
+#### Prompt
+
+```text
+Mulai dari close-up kompas kuningan di telapak tangan yang terbuka, lalu dolly mundur untuk memperlihatkan seorang pendaki di punggungan saat matahari terbit. Satu gerakan berkelanjutan yang berakhir pada bidikan lebar yang stabil. Angin, burung di kejauhan.
 ```
 
 <a id="category-3"></a>

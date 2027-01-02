@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "vi",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Từ la bàn đồng trên lòng bàn tay lùi ra sống núi lúc bình minh",
+    "description": "Một cú dolly lùi liên tục trong tám giây, từ la bàn đồng trên lòng bàn tay mở đến người đi bộ trên sống núi lúc bình minh. Ở 0,8 giây la bàn chiếm tiền cảnh; đến 7,2 giây người đi bộ nhỏ trước dãy núi, và cảnh rộng cuối dừng ổn định.",
+    "prompt": "Bắt đầu cận cảnh một la bàn đồng trong lòng bàn tay mở, rồi dolly lùi để lộ người đi bộ trên sống núi lúc bình minh. Một chuyển động máy liên tục, kết thúc bằng cảnh rộng ổn định. Gió, chim ở xa.",
+    "category": "Quay một cú máy liên tục",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "vi",
+    "featured": false
   }
 ]

@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Een heldere, kleurrijke reclamestijl met fruitkoekjes in de hoofdrol, in vier sm
 
 
 - [`Match-cut & creatieve effecten`](#category-1): **1**
-- [`One-take-cinematografie`](#category-2): **1**
+- [`One-take-cinematografie`](#category-2): **2**
 - [`Multi-beeldreferentie`](#category-3): **3**
 - [`Videobewerking`](#category-4): **2**
 - [`Referentiegestuurde tutorial`](#category-5): **1**
@@ -468,7 +468,7 @@ Een razendsnelle, cinematische match-cut-kortfilm, synchroon aan een stuwende el
 
 <a id="category-2"></a>
 
-### One-take-cinematografie (1)
+### One-take-cinematografie (2)
 
 ### No. 1: Steampunk-uurwerk — one-take van 30s
 
@@ -488,6 +488,26 @@ Een steampunk-miniatuur-3D-sequentie van 30 seconden met doorlopend cirkelende, 
 
 ```text
 Een hoogwaardige, diep cinematische 3D-motion-graphics-sequentie van 30 seconden in een verfijnde steampunk- en vintage-miniatuurstijl, met doorlopend vloeiend cirkelende en doorheen glijdende camerabewegingen. [0-10s] Macro-close-up van een antieke messing wijzerplaat die zich laag voor laag ontvouwt tot in elkaar grijpende, roterende tandwielringen en volumetrische mist. De camera boort naar beneden door de tandwielen heen; een mechanische ornithopter schroeft zich omhoog uit een miniatuurcanyon van opgestapelde, verweerde oude boeken. [10-20s] De camera glijdt naar voren en volgt de ornithopter, gaat naadloos over in een snel ronddraaiend, sierlijk bewerkt messing zoötroop dat het licht van galopperende mechanische paarden projecteert. Het licht springt naar buiten en de scène wordt een zwevende messing kabelbaan op glinsterende koperen rails door een woud van tandwielen, badend in cinematisch licht van het gouden uur. [20-30s] De camera pant elegant naar beneden; daaronder verschijnt een verfijnd houten zeilschip met uurwerk dat door diepblauwe golven met glastextuur snijdt, die veranderen in een gloeiende reusachtige maan waarover silhouetten van ontdekkingsreizigers met lantaarns onder de sterren een bergkam van kristaladers beklimmen. De camera schroeft zich soepel terug door etherische wolken naar de tikkende messing wijzerplaat. Hyperreële mechanische texturen, rijke messing- en goudtinten, cinematische geringe scherptediepte, soepel en naadloos doorheen glijdend camerawerk, epische, fantastische avonturensfeer.
+```
+
+### No. 2: Van een koperen kompas naar een bergrug bij zonsopkomst in één doorlopende terugtrekking
+
+- **Category:** `One-take-cinematografie`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `nl`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Een doorlopende dolly terug van acht seconden, van een koperen kompas in een open handpalm naar een wandelaar op een bergrug bij zonsopkomst. Op 0,8 s vult het kompas de voorgrond; op 7,2 s is de wandelaar klein tegen de bergen en het laatste totaalshot komt tot rust.
+
+#### Prompt
+
+```text
+Begin dicht op een koperen kompas in een open handpalm en dolly dan terug om een wandelaar op een bergrug bij zonsopkomst te tonen. Eén doorlopende beweging die eindigt op een stabiel totaalshot. Wind, verre vogels.
 ```
 
 <a id="category-3"></a>

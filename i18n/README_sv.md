@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ En ljus, färgstark reklamstil med fruktiga kakor som huvudmotiv, i fyra smaker 
 
 
 - [`Match-cut och kreativa effekter`](#category-1): **1**
-- [`Filmfoto i en tagning`](#category-2): **1**
+- [`Filmfoto i en tagning`](#category-2): **2**
 - [`Flera referensbilder`](#category-3): **3**
 - [`Videoredigering`](#category-4): **2**
 - [`Referensstyrd handledning`](#category-5): **1**
@@ -468,7 +468,7 @@ En snabb, filmisk kortfilm i match-cut synkad till en drivande elektronisk beat.
 
 <a id="category-2"></a>
 
-### Filmfoto i en tagning (1)
+### Filmfoto i en tagning (2)
 
 ### No. 1: Steampunk-urverk — en tagning på 30 s
 
@@ -488,6 +488,26 @@ En 30 sekunder lång steampunk-miniatyr i 3D med kontinuerliga, kringsvepande ka
 
 ```text
 En exklusiv, djupt filmisk 30 sekunder lång 3D-motiongrafiksekvens i förfinad steampunk- och vintageminiatyrstil, med kontinuerliga, flytande kringsvepande kamerarörelser rakt genom objekten. [0-10s] Makronärbild av en antik urtavla i mässing som lager för lager veckas ut till ingreppande roterande kugghjulsringar och volumetrisk dimma. Kameran tränger ned genom kugghjulen; en mekanisk ornitopter stiger spiralformat upp ur en miniatyrkanjon av staplade, väderbitna gamla böcker. [10-20s] Kameran glider framåt och följer ornitoptern, och passerar sömlöst in i en snabbt snurrande, utsmyckad zoetrop i mässing som projicerar ljus av galopperande mekaniska hästar. Ljuset hoppar ut och scenen blir en svävande linbanevagn i mässing på glittrande kopparräls genom en skog av kugghjul, badande i filmiskt golden hour-ljus. [20-30s] Kameran panorerar elegant nedåt; nedanför framträder ett utsökt mekaniskt segelfartyg i trä som skär genom djupblå vågor med glastextur, vilka förvandlas till en lysande jättemåne med siluetter av upptäcktsresande som bär lyktor och vandrar längs en åsrygg med kristallådror under stjärnorna. Kameran spiralar mjukt tillbaka genom eteriska moln till den tickande mässingsurtavlan. Hyperrealistiska mekaniska texturer, rika mässings- och guldtoner, filmiskt grunt skärpedjup, mjukt sömlöst kamerajobb rakt genom objekten, episk, sagolik äventyrsatmosfär.
+```
+
+### No. 2: Från en mässingskompass till en ås i soluppgång i en enda åkning bakåt
+
+- **Category:** `Filmfoto i en tagning`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `sv`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+En sammanhängande åtta sekunders dolly bakåt, från en mässingskompass i en öppen handflata till en vandrare på en ås i soluppgång. Vid 0,8 s fyller kompassen förgrunden; vid 7,2 s är vandraren liten mot bergen och den sista vida bilden stannar.
+
+#### Prompt
+
+```text
+Börja nära en mässingskompass i en öppen handflata och åk sedan bakåt för att visa en vandrare på en ås i soluppgång. En sammanhängande rörelse som slutar i en stabil vid bild. Vind, avlägsna fåglar.
 ```
 
 <a id="category-3"></a>

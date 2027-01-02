@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Um estilo publicitário luminoso e colorido com biscoitos frutados como protagon
 
 
 - [`Match-cut e efeitos criativos`](#category-1): **1**
-- [`Cinematografia em plano-sequência`](#category-2): **1**
+- [`Cinematografia em plano-sequência`](#category-2): **2**
 - [`Referência com múltiplas imagens`](#category-3): **3**
 - [`Edição de vídeo`](#category-4): **2**
 - [`Tutorial guiado por referências`](#category-5): **1**
@@ -468,7 +468,7 @@ Um curta-metragem cinematográfico e acelerado com match-cut sincronizado a uma 
 
 <a id="category-2"></a>
 
-### Cinematografia em plano-sequência (1)
+### Cinematografia em plano-sequência (2)
 
 ### No. 1: Mecanismo de relojoaria steampunk — plano-sequência de 30 s
 
@@ -488,6 +488,26 @@ Uma sequência 3D de 30 segundos em miniatura steampunk com movimentos de câmer
 
 ```text
 Uma sequência de motion graphics 3D de 30 segundos, sofisticada e profundamente cinematográfica, em um refinado estilo steampunk e de miniatura vintage, com um orbitar fluido e contínuo e movimentos de câmera que atravessam os elementos. [0-10s] Close macro do mostrador de um antigo relógio de latão que se desdobra camada a camada em anéis de engrenagens que giram e se encaixam, em meio a névoa volumétrica. A câmera mergulha através das engrenagens; um ornitóptero mecânico sobe em espiral de um cânion em miniatura de velhos livros gastos e empilhados. [10-20s] A câmera avança deslizando enquanto acompanha o ornitóptero e penetra sem cortes em um ornamentado zootrópio de latão que gira em alta velocidade e projeta a luz de cavalos mecânicos a galope. A luz salta para fora e a cena se torna um bondinho de latão flutuando sobre reluzentes trilhos de cobre através de uma floresta de engrenagens, banhado por uma luz cinematográfica de hora dourada. [20-30s] A câmera desce com elegância; abaixo surge um requintado veleiro de madeira de relojoaria cortando ondas de textura vítrea azul-profundo, que se transformam em uma gigantesca lua luminosa com silhuetas de exploradores segurando lampiões atravessando uma crista de veios de cristal sob as estrelas. A câmera retorna em espiral, com suavidade, através de nuvens etéreas até o mostrador de latão que faz tique-taque. Texturas mecânicas hiper-realistas, ricos tons de latão e ouro, pouca profundidade de campo cinematográfica, movimentos de câmera suaves que atravessam os elementos sem cortes, atmosfera épica de aventura fantástica.
+```
+
+### No. 2: De uma bússola de latão à crista do nascer do sol num único recuo
+
+- **Category:** `Cinematografia em plano-sequência`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `pt`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Um dolly atrás contínuo de oito segundos, de uma bússola de latão numa palma aberta até um caminhante numa crista ao nascer do sol. Aos 0,8 s a bússola ocupa o primeiro plano; aos 7,2 s o caminhante está pequeno diante das montanhas e o plano aberto final estabiliza.
+
+#### Prompt
+
+```text
+Começa em close numa bússola de latão numa palma aberta e faz dolly atrás para revelar um caminhante numa crista ao nascer do sol. Um único movimento contínuo que termina num plano aberto estável. Vento, pássaros distantes.
 ```
 
 <a id="category-3"></a>

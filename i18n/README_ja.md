@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`マッチカットとクリエイティブエフェクト`](#category-1): **1**
-- [`ワンテイク撮影`](#category-2): **1**
+- [`ワンテイク撮影`](#category-2): **2**
 - [`複数画像リファレンス`](#category-3): **3**
 - [`動画編集`](#category-4): **2**
 - [`リファレンス誘導チュートリアル`](#category-5): **1**
@@ -468,7 +468,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-2"></a>
 
-### ワンテイク撮影 (1)
+### ワンテイク撮影 (2)
 
 ### No. 1: スチームパンクの時計仕掛け — 30秒ワンテイク
 
@@ -488,6 +488,26 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 ```text
 洗練されたスチームパンクとヴィンテージ・ミニチュアの様式による、ハイエンドで深くシネマティックな30秒の3Dモーショングラフィックス・シーケンス。途切れなく流麗に旋回し、対象を通り抜けていくカメラワーク。[0-10s] アンティークな真鍮の時計文字盤のマクロクローズアップが、一層また一層と噛み合い回転する歯車のリングとボリューメトリックな霧へと展開していく。カメラは歯車を貫いて下降し、風化した古書が積み重なるミニチュアの峡谷から機械仕掛けのオーニソプター（羽ばたき飛行機）が螺旋を描いて舞い上がる。[10-20s] カメラは前進しながらオーニソプターを追い、高速回転する装飾的な真鍮のゾートロープへとシームレスに入り込み、疾走する機械仕掛けの馬の光が投影される。その光が飛び出し、シーンは歯車の森を抜けてきらめく銅のレールを走る真鍮の浮遊ケーブルカーへと変わり、シネマティックなゴールデンアワーの光に包まれる。[20-30s] カメラは優雅に下へパンし、下方には深いブルーのガラス質の波を切り裂く精巧な時計仕掛けの木造帆船が現れ、それは発光する巨大な月へと姿を変え、ランタンを掲げた探検家のシルエットが星空の下、水晶の鉱脈が走る尾根を踏破していく。カメラは幻想的な雲の中をなめらかに螺旋を描いて戻り、時を刻む真鍮の時計文字盤へと帰る。超リアルな機械の質感、豊かな真鍮とゴールドのトーン、シネマティックな浅い被写界深度、なめらかでシームレスなパススルーのカメラワーク、壮大で幻想的な冒険の雰囲気。
+```
+
+### No. 2: 掌の真鍮コンパスから日の出の尾根へ一気に引く
+
+- **Category:** `ワンテイク撮影`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `ja`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+開いた掌の真鍮コンパスから、日の出の尾根に立つハイカーまで、8秒の連続ドリーバック。0.8秒でコンパスが前景を占め、7.2秒ではハイカーが山並みの前で小さくなり、最後のワイドは止まって落ち着く。
+
+#### Prompt
+
+```text
+開いた掌の中の真鍮コンパスのクローズアップから始め、ドリーバックして日の出の尾根に立つハイカーを見せる。一つの連続した動きで、安定したワイドショットで終わる。風、遠くの鳥。
 ```
 
 <a id="category-3"></a>

@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "ar",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "من بوصلة نحاسية إلى حافة شروق في سحب واحد متواصل",
+    "description": "سحب كاميرا متواصل لثماني ثوانٍ من بوصلة نحاسية في كف مفتوحة إلى متجول على حافة جبل عند الشروق. عند 0.8 ث تملأ البوصلة المقدمة، وعند 7.2 ث يصبح المتجول صغيراً أمام الجبال، واللقطة الواسعة الأخيرة تستقر.",
+    "prompt": "ابدأ بلقطة قريبة لبوصلة نحاسية في كف مفتوحة، ثم اسحب الكاميرا إلى الخلف لتكشف متجولاً على حافة جبل عند الشروق. حركة واحدة متواصلة تنتهي بلقطة واسعة مستقرة. ريح، وطيور بعيدة.",
+    "category": "التصوير بلقطة واحدة متواصلة",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "ar",
+    "featured": false
   }
 ]

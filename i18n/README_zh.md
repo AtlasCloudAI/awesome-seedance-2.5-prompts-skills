@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 一个经过整理的 Seedance 2.5 视频提示词库，以及可安装的 **Seedance 2.5 Skill**。这个 Agent Skill 可以优化提示词、按需规划并检查 Storyboard，并生成可控视频。Storyboard 图片默认使用 Seedream 5.0 Pro，当前视频生成默认使用 Seedance 2.0；只有当所选服务商实际提供 Seedance 2.5 时，才切换到 2.5。
 
@@ -173,9 +173,9 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 | 指标 | 数量 |
 |--------|-------|
-| 提示词总数 | **150** |
+| 提示词总数 | **151** |
 | 分类数 | **33** |
-| 预览视频数 | **50** |
+| 预览视频数 | **51** |
 | 最后更新 | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 
 - [`匹配剪辑与创意特效`](#category-1): **1**
-- [`一镜到底运镜`](#category-2): **1**
+- [`一镜到底运镜`](#category-2): **2**
 - [`多图参考`](#category-3): **3**
 - [`视频编辑`](#category-4): **2**
 - [`参考图引导教程`](#category-5): **1**
@@ -468,7 +468,7 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 <a id="category-2"></a>
 
-### 一镜到底运镜 (1)
+### 一镜到底运镜 (2)
 
 ### No. 1: 蒸汽朋克发条机械 —— 30 秒一镜到底
 
@@ -488,6 +488,26 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 ```text
 一段高端、极具电影感的 30 秒 3D 动态影像，采用精致的蒸汽朋克与复古微缩风格，运用持续流畅的环绕与穿越式运镜。[0-10s] 一枚古董黄铜钟面的微距特写，层层展开为相互咬合、转动的齿轮环与体积雾。镜头向下穿透齿轮；一架机械扑翼机从一座由风化旧书堆叠而成的微缩峡谷中盘旋而上。[10-20s] 镜头向前滑行跟拍扑翼机，无缝穿入一座飞速旋转、装饰华丽的黄铜走马灯，投射出奔腾的机械骏马光影。光影跃出，画面化为一辆黄铜悬浮缆车，行驶在闪烁的铜轨上，穿越齿轮森林，沐浴在电影感的黄金时刻光线中。[20-30s] 镜头优雅地向下摇；下方现出一艘精致的发条木质帆船，破开深蓝色、玻璃质感的波浪，波浪又幻化为一轮发光的巨月，手持灯笼的探险者剪影正在星空下跋涉于水晶矿脉的山脊之上。镜头顺畅地螺旋穿回缥缈云层，回到滴答作响的黄铜钟面。超写实的机械质感，浓郁的黄铜与金色调，电影级浅景深，流畅无缝的穿越式运镜，史诗般的奇幻冒险氛围。
+```
+
+### No. 2: 从掌心的指南针后拉到日出山脊
+
+- **分类:** `一镜到底运镜`
+- **来源:** `community`
+- **作者:** Seedance AI (@maomaotocome)
+- **语言:** `zh`
+- **视频:** [查看](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+用一个连续后拉镜头，在八秒内从掌心特写过渡到山脊远景。约 0.8 秒时黄铜指南针占据前景，到 7.2 秒时登山者在群山前变得很小，最后的远景停稳。
+
+#### 提示词
+
+```text
+从摊开的掌心里一枚黄铜指南针的特写开始，然后向后移动镜头，展现日出时山脊上的一名徒步者。镜头连续运动，最后停在稳定的远景。风声，远处的鸟鸣。
 ```
 
 <a id="category-3"></a>

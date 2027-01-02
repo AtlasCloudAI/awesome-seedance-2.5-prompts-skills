@@ -28058,5 +28058,21 @@
       "images": [],
       "video": "media/seedance-2-5/x_2133327588391072224.mp4"
     }
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "From a brass compass to a sunrise ridge in one continuous pullback",
+    "description": "One continuous eight-second dolly back from a brass compass in an open palm to a hiker on a sunrise ridge. At 0.8s the compass fills the foreground; at 7.2s the hiker is small against the mountains, and the wide shot settles.",
+    "prompt": "Start close on a brass compass in an open palm, then dolly back to reveal a hiker on a ridge at sunrise. One continuous move that ends on a stable wide shot. Wind, distant birds.",
+    "category": "One-Take Cinematography",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "en",
+    "featured": false
   }
 ]

@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "es",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "De una brújula de latón a la cresta del amanecer en un solo retroceso",
+    "description": "Un dolly atrás continuo de ocho segundos, desde una brújula de latón en una palma abierta hasta un senderista en una cresta al amanecer. A los 0,8 s la brújula llena el primer plano; a los 7,2 s el senderista es pequeño frente a las montañas y el plano general final se asienta.",
+    "prompt": "Empieza en un primer plano de una brújula de latón en una palma abierta y haz un dolly atrás para revelar a un senderista en una cresta al amanecer. Un solo movimiento continuo que termina en un plano general estable. Viento y pájaros lejanos.",
+    "category": "Cinematografía en plano secuencia",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "es",
+    "featured": false
   }
 ]

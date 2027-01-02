@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "zh-TW",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "從掌心的指南針後拉到日出山脊",
+    "description": "用一個連續後拉鏡頭，在八秒內從掌心特寫過渡到山脊遠景。約 0.8 秒時黃銅指南針佔據前景，到 7.2 秒時登山者在群山前變得很小，最後的遠景停穩。",
+    "prompt": "從攤開的掌心裡一枚黃銅指南針的特寫開始，然後向後移動鏡頭，展現日出時山脊上的一名徒步者。鏡頭連續運動，最後停在穩定的遠景。風聲，遠處的鳥鳴。",
+    "category": "一鏡到底運鏡",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "zh-TW",
+    "featured": false
   }
 ]

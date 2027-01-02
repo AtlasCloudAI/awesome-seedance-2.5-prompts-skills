@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Un style publicitaire lumineux et coloré avec des biscuits aux fruits en vedett
 
 
 - [`Match-cut & effets créatifs`](#category-1): **1**
-- [`Cinématographie en plan-séquence`](#category-2): **1**
+- [`Cinématographie en plan-séquence`](#category-2): **2**
 - [`Référence multi-images`](#category-3): **3**
 - [`Montage vidéo`](#category-4): **2**
 - [`Tutoriel guidé par référence`](#category-5): **1**
@@ -468,7 +468,7 @@ Un court-métrage cinématographique en match-cut au rythme effréné, synchroni
 
 <a id="category-2"></a>
 
-### Cinématographie en plan-séquence (1)
+### Cinématographie en plan-séquence (2)
 
 ### No. 1: Horlogerie steampunk — plan-séquence de 30s
 
@@ -488,6 +488,26 @@ Une séquence 3D en miniature steampunk de 30 secondes, avec des mouvements de c
 
 ```text
 Une séquence de motion graphics 3D de 30 secondes, haut de gamme et profondément cinématographique, dans un style steampunk raffiné et de miniature vintage, avec des mouvements de caméra orbitaux et traversants, fluides et continus. [0-10s] Gros plan macro sur un cadran d'horloge ancien en laiton qui se déploie couche par couche en anneaux d'engrenages rotatifs imbriqués et en brume volumétrique. La caméra plonge à travers les engrenages ; un ornithoptère mécanique s'élève en spirale depuis un canyon miniature de vieux livres usés empilés. [10-20s] La caméra glisse vers l'avant en suivant l'ornithoptère, passant sans raccord dans un zootrope en laiton ouvragé qui tourne à vive allure et projette la lumière de chevaux mécaniques au galop. La lumière jaillit et la scène devient un téléphérique flottant en laiton sur des rails de cuivre scintillants à travers une forêt d'engrenages, baigné d'une lumière cinématographique d'heure dorée. [20-30s] La caméra effectue un panoramique élégant vers le bas ; en dessous apparaît un exquis voilier en bois à mécanisme d'horlogerie fendant des vagues d'un bleu profond à la texture de verre, qui se transforment en une gigantesque lune lumineuse où des silhouettes d'explorateurs portant des lanternes gravissent une crête de veines de cristal sous les étoiles. La caméra remonte en spirale en douceur à travers des nuages éthérés jusqu'au cadran en laiton qui tictaque. Textures mécaniques hyperréalistes, riches tons de laiton et d'or, faible profondeur de champ cinématographique, travail de caméra traversant fluide et sans raccord, atmosphère d'aventure épique et fantastique.
+```
+
+### No. 2: D'une boussole en laiton à une crête au lever du soleil en un seul recul
+
+- **Category:** `Cinématographie en plan-séquence`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `fr`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un travelling arrière continu de huit secondes, d'une boussole en laiton dans une paume ouverte jusqu'à un randonneur sur une crête au lever du soleil. À 0,8 s la boussole occupe l'avant-plan ; à 7,2 s le randonneur est petit face aux montagnes, et le plan large final se stabilise.
+
+#### Prompt
+
+```text
+Commence en gros plan sur une boussole en laiton dans une paume ouverte, puis travelling arrière pour révéler un randonneur sur une crête au lever du soleil. Un seul mouvement continu qui se termine sur un plan large stable. Vent, oiseaux au loin.
 ```
 
 <a id="category-3"></a>

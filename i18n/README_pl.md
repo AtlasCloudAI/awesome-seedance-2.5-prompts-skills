@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Jasny, kolorowy styl reklamy, w którym bohaterami są owocowe ciasteczka w czte
 
 
 - [`Match-cut i efekty kreatywne`](#category-1): **1**
-- [`Zdjęcia w jednym ujęciu`](#category-2): **1**
+- [`Zdjęcia w jednym ujęciu`](#category-2): **2**
 - [`Wiele obrazów referencyjnych`](#category-3): **3**
 - [`Montaż wideo`](#category-4): **2**
 - [`Poradnik z referencjami`](#category-5): **1**
@@ -468,7 +468,7 @@ Dynamiczny, kinowy film krótkometrażowy w technice match-cut zsynchronizowany 
 
 <a id="category-2"></a>
 
-### Zdjęcia w jednym ujęciu (1)
+### Zdjęcia w jednym ujęciu (2)
 
 ### No. 1: Steampunkowy mechanizm zegarowy — jedno ujęcie 30s
 
@@ -488,6 +488,26 @@ Dynamiczny, kinowy film krótkometrażowy w technice match-cut zsynchronizowany 
 
 ```text
 Wysokiej klasy, głęboko kinowa 30-sekundowa sekwencja grafiki ruchomej 3D w wyrafinowanym stylu steampunk i vintage-miniatury, z ciągłymi, płynnymi ruchami kamery orbitującej i przenikającej przez obiekty. [0-10s] Makro zbliżenie zabytkowej mosiężnej tarczy zegara, która warstwa po warstwie rozkłada się w zazębiające się, obracające się pierścienie zębatek i wolumetryczną mgłę. Kamera przebija się w dół przez tryby; mechaniczny ornitopter wzbija się spiralnie z miniaturowego kanionu z ułożonych w stos zwietrzałych, starych książek. [10-20s] Kamera płynie do przodu, śledząc ornitoptera, i bezszwowo wnika w szybko wirujący, zdobny mosiężny zoetrop rzucający światło galopujących mechanicznych koni. Światło wyskakuje na zewnątrz i scena zmienia się w mosiężną, unoszącą się kolejkę linową na lśniących miedzianych szynach, sunącą przez las zębatek, skąpaną w kinowym świetle złotej godziny. [20-30s] Kamera elegancko opada w dół; poniżej pojawia się misterny, mechaniczny drewniany żaglowiec przecinający granatowe fale o teksturze szkła, które przeobrażają się w świecący, ogromny księżyc z sylwetkami odkrywców trzymających latarnie, wędrujących po grani z kryształowymi żyłami pod gwiazdami. Kamera płynnie zawraca spiralą przez eteryczne chmury z powrotem do tykającej mosiężnej tarczy zegara. Hiperrealistyczne mechaniczne tekstury, bogate mosiężne i złote tony, kinowa płytka głębia ostrości, gładka, bezszwowa praca kamery przenikającej przez obiekty, epicka, baśniowa atmosfera przygody.
+```
+
+### No. 2: Od mosiężnego kompasu do grani o wschodzie w jednym ciągłym odjeździe
+
+- **Category:** `Zdjęcia w jednym ujęciu`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `pl`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Ciągły ośmiosekundowy odjazd od mosiężnego kompasu na otwartej dłoni do wędrowca na grani o wschodzie słońca. Przy 0,8 s kompas wypełnia pierwszy plan; przy 7,2 s wędrowiec jest mały na tle gór, a końcowy plan szeroki się uspokaja.
+
+#### Prompt
+
+```text
+Zacznij od zbliżenia mosiężnego kompasu na otwartej dłoni, potem odjedź kamerą, aby odsłonić wędrowca na grani o wschodzie słońca. Jeden ciągły ruch, który kończy się stabilnym planem szerokim. Wiatr, dalekie ptaki.
 ```
 
 <a id="category-3"></a>
