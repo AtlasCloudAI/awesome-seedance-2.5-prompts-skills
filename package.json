@@ -6,7 +6,8 @@
   "scripts": {
     "sync": "tsx scripts/sync-homepage-data.ts",
     "generate": "tsx scripts/generate-readmes.ts",
-    "build-all": "npm run sync && npm run generate"
+    "build-all": "npm run sync && npm run generate",
+    "test": "node --test scripts/issue-8-prompt.test.mjs"
   },
   "devDependencies": {
     "@types/node": "^24.8.1",

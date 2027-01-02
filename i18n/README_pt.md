@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,7 +173,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
 | Preview Videos | **50** |
 | Last Updated | **2027-01-02** |
@@ -415,7 +415,7 @@ Um estilo publicitário luminoso e colorido com biscoitos frutados como protagon
 - [`Gastronomia e Restaurantes`](#category-10): **8**
 - [`Beleza e Moda`](#category-11): **6**
 - [`Tecnologia Digital`](#category-12): **6**
-- [`Automóveis`](#category-13): **4**
+- [`Automóveis`](#category-13): **5**
 - [`Imobiliário e Lar`](#category-14): **4**
 - [`Narração Pessoal / Humanos Digitais`](#category-15): **6**
 - [`Minissérie / Narrativa Emocional`](#category-16): **8**
@@ -1456,7 +1456,7 @@ Restrições Gerais: Sem legendas; não gerar Logotipo; não gerar marcas d'águ
 
 <a id="category-13"></a>
 
-### Automóveis (4)
+### Automóveis (5)
 
 ### No. 1: Perseguição Noturna
 
@@ -1552,6 +1552,356 @@ Shot 4: Plano médio, tomada aérea da cabine inteira, luz do teto solar caindo 
 Shot 5: Plano médio aproximado, a câmera sobe lentamente e termina com a cabine em foco, luz quente se espalhando, (música desaparece gradualmente) 【Cabine Serena】.
 Restrições: Materiais e esquema de cores conforme Imagem 1, sem alterações; não inventar conteúdo específico da UI da tela central; luz quente da cabine mantida durante todo o vídeo.
 Restrições Gerais: Sem legendas; não gerar Logo; não gerar marca d'água; cada tomada usa apenas um tipo de movimento de câmera; pessoas devem ter movimentos naturais sutis, não como estátuas.
+```
+
+### No. 5: Ultimate Racing Rush: Mustang Drift, Dodge Power, Formula Crash & Extreme Mountain Bike
+
+- **Category:** `Automóveis`
+- **Source:** `community`
+- **Author:** Mora
+- **Language:** `pt`
+
+#### Description
+
+Create an ultra-realistic, high-budget cinematic action trailer combining extreme motorsport, muscle cars, Formula racing, and extreme mountain biking.
+
+#### Prompt
+
+```text
+Create an ultra-realistic, high-budget cinematic action trailer combining extreme motorsport, muscle cars, Formula racing, and extreme mountain biking.
+
+The entire video must be vertical 9:16, Full HD 1080×1920, photorealistic, cinematic, highly detailed, with realistic physics, professional motorsport cinematography, dynamic camera movement, realistic lighting, accurate reflections, natural motion blur, volumetric atmosphere, and premium blockbuster visual quality.
+
+The video should feel like an intense professional racing commercial/trailer, with perfectly synchronized visuals and sound design.
+
+---
+
+SCENE 1 — EXTREME MUSTANG MOUNTAIN DRIFT
+
+Open at dusk/night on a spectacular winding mountain road carved into a massive rocky mountain range.
+
+The environment is dark and cinematic, with enormous mountains, dense forests, dramatic clouds, distant lights, illuminated road barriers, and powerful artificial racing lights positioned around the dangerous mountain corners.
+
+A modern Ford Mustang performance race car appears extremely far away on the mountain road.
+
+The Mustang accelerates aggressively toward the camera at very high speed.
+
+Start with a long-lens cinematic shot showing the Mustang approaching from the distance, then smoothly transition into a low-angle tracking shot close to the asphalt.
+
+The engine gradually becomes louder as the car approaches.
+
+Use an extremely realistic high-performance Mustang V8 engine sound with deep exhaust rumble, aggressive throttle response, realistic RPM increase, gear changes, intake sound, and exhaust crackles.
+
+As the Mustang reaches a sharp mountain hairpin, it suddenly initiates a powerful high-speed controlled drift.
+
+The rear of the Mustang swings outward while the front wheels counter-steer naturally.
+
+Generate realistic tire smoke, tire deformation, subtle sparks, road dust, reflections on the wet-looking asphalt, suspension compression, wheel rotation, and realistic body movement.
+
+The camera rapidly tracks alongside the Mustang while maintaining cinematic focus.
+
+Use strong but realistic motion blur around the environment while keeping the vehicle itself sharp and detailed.
+
+Add subtle camera shake synchronized with the engine, tire impact, and drift.
+
+At the climax of the drift, the Mustang passes extremely close to the camera.
+
+The camera performs a rapid cinematic whip-pan, creating a powerful transition using speed ramping, motion blur, light streaks, and environmental blur.
+
+---
+
+SCENE 2 — DODGE MUSCLE CAR COASTAL HIGHWAY
+
+The whip-pan transition reveals a spectacular coastal highway at golden sunset.
+
+A huge ocean stretches into the distance beside a dramatic rocky coastline.
+
+The sun is low on the horizon, producing intense golden-orange light across the ocean and road.
+
+Palm trees, cliffs, distant buildings, highway lights, and traffic create a massive cinematic environment.
+
+A powerful red Dodge Challenger-style muscle car appears far away on the highway.
+
+It rapidly accelerates toward the camera.
+
+Begin with a wide cinematic establishing shot showing the entire coastline, then transition into a low front three-quarter tracking shot.
+
+The Dodge becomes progressively larger as it approaches.
+
+Use a deep, aggressive Dodge V8 muscle-car engine sound, with realistic exhaust rumble, acceleration, gear changes, rising RPM, and throttle response.
+
+The sunset must create realistic reflections across the Dodge's red bodywork, windshield, hood, headlights, and wheels.
+
+Show realistic wheel rotation, tire deformation, suspension movement, road reflections, atmospheric haze, and natural motion blur.
+
+Traffic in the background should move naturally and independently, creating a convincing sense of speed and depth.
+
+The Dodge rapidly passes extremely close to the camera.
+
+As it passes, create a dramatic speed-ramp transition.
+
+The camera whips rapidly across the scene, with golden light streaks and motion blur completely filling the frame.
+
+The environment transforms from sunset into a brightly illuminated night-time professional racing circuit.
+
+---
+
+SCENE 3 — FORMULA RACING NIGHT CRASH
+
+Reveal a massive professional Formula-style street racing circuit at night.
+
+The circuit is surrounded by modern skyscrapers covered in illuminated windows, giant digital screens, racing advertisements, grandstands filled with spectators, safety barriers, floodlights, and emergency vehicles.
+
+The atmosphere is intense, loud, and electric.
+
+A high-performance open-wheel Formula race car approaches rapidly from far down the circuit.
+
+Its engine produces an extremely high-pitched, powerful professional racing sound.
+
+Use realistic Formula-car engine acoustics, rapid RPM changes, gear shifts, tire noise, aerodynamic wind noise, crowd ambience, and track atmosphere.
+
+A second Formula-style race car enters the corner at extremely high speed.
+
+Both cars rapidly converge.
+
+Build tension through increasingly fast camera cuts and increasingly loud engine sounds.
+
+The second car suddenly loses control and crashes into the other race car at the corner.
+
+Create a spectacular but physically believable motorsport accident.
+
+Show realistic carbon-fiber body fragments, detached aerodynamic parts, tire smoke, sparks, dust, debris, and a brief cinematic burst of fire caused by the collision.
+
+The crash must remain non-graphic, with no visible injuries or harmed people.
+
+Emergency vehicles and track safety personnel remain in the background.
+
+After the collision, the Formula car in the foreground remains under control and performs a dramatic controlled drift through the corner, producing dense tire smoke.
+
+The camera rapidly circles around the car while maintaining sharp focus on the vehicle.
+
+Use dramatic reflections from the track lights across the wet-looking asphalt.
+
+Add intense camera shake during the impact, followed by a smooth stabilization as the drifting Formula car exits the corner.
+
+The smoke from the drift gradually fills the screen.
+
+Use the smoke as a natural transition into the final scene.
+
+---
+
+SCENE 4 — EXTREME MOUNTAIN BIKE JUMP
+
+The smoke clears to reveal an enormous mountain landscape at twilight.
+
+Massive snow-covered peaks rise behind sharp rocky cliffs.
+
+The sky contains deep blue, purple, and warm sunset tones.
+
+Bright cinematic lights illuminate the dangerous rocky jump from multiple directions.
+
+A professional downhill mountain biker wearing full protective racing gear and a full-face helmet approaches a massive rocky jump at extremely high speed.
+
+The camera begins behind and slightly below the rider, emphasizing the enormous scale of the mountain.
+
+The rider launches from the cliff edge.
+
+The mountain bike becomes completely airborne above the massive valley.
+
+Immediately switch into a dynamic cinematic tracking shot following the rider through the air.
+
+Show realistic wheel rotation, suspension movement, chain movement, dust particles, wind interaction, clothing movement, and natural body positioning.
+
+Use a combination of real-time speed and dramatic slow motion.
+
+As the rider reaches the highest point of the jump, dramatically slow the footage down.
+
+The camera smoothly moves around the rider in a cinematic arc while keeping the rider perfectly framed against the mountains.
+
+Use realistic atmospheric perspective, volumetric light rays, floating dust particles, detailed rocks, distant valleys, and natural sunset illumination.
+
+The mountain-bike sound design should include tire noise, suspension movement, chain and drivetrain sounds, wind rushing around the rider, and distant mountain ambience.
+
+At the peak of the jump, gradually reduce the motion until the scene becomes an almost frozen cinematic moment.
+
+End on an epic hero shot of the airborne rider silhouetted against the enormous mountain range.
+
+Hold the final composition for several seconds.
+
+---
+
+CINEMATIC TRANSITIONS
+
+Every scene must transition naturally into the next.
+
+Use:
+
+- High-speed whip pans
+- Speed ramps
+- Directional motion blur
+- Light streaks
+- Smoke transitions
+- Camera rotations
+- Match cuts based on movement
+- Environmental motion transitions
+- Realistic lens effects
+
+Never use generic fades, basic crossfades, or abrupt scene changes.
+
+Each transition should feel physically connected to the movement of the previous scene.
+
+---
+
+CAMERA & CINEMATOGRAPHY
+
+Use professional motorsport cinematography throughout.
+
+Include:
+
+- Low-angle tracking shots
+- Front three-quarter vehicle shots
+- Wide establishing shots
+- Long-lens compression
+- High-speed chase camera
+- Dynamic handheld camera movement
+- Drone-like aerial shots
+- Close-up wheel shots
+- Extreme low-angle shots
+- Cinematic orbit shots
+- Slow-motion hero shots
+
+Use realistic depth of field and cinematic lens behavior.
+
+Keep the main vehicles extremely detailed and sharp while allowing the background to naturally blur during high-speed movement.
+
+---
+
+LIGHTING
+
+Lighting must change naturally according to each environment.
+
+Scene 1:
+Dark blue mountain night, powerful artificial racing lights, headlights, reflections, and subtle atmospheric haze.
+
+Scene 2:
+Warm golden-orange sunset, strong sunlight reflections on the ocean and car body, realistic lens flare.
+
+Scene 3:
+Professional night-race lighting, stadium floodlights, neon city lights, emergency lights, illuminated advertisements, and wet asphalt reflections.
+
+Scene 4:
+Blue-purple twilight with warm sunset highlights, powerful artificial lights illuminating the rocks and rider.
+
+All lighting must remain physically believable and cinematic.
+
+---
+
+SOUND DESIGN
+
+Create a complete cinematic soundscape synchronized perfectly with the visuals.
+
+Each vehicle must have its own authentic engine character.
+
+Mustang:
+Deep aggressive V8 sound, powerful acceleration, realistic gear changes, tire screeching, exhaust rumble.
+
+Dodge:
+Deep muscle-car V8 sound, heavy exhaust note, aggressive acceleration and realistic gear changes.
+
+Formula cars:
+Extremely high-revving racing engines, rapid gear changes, turbo/aerodynamic sounds, tire squeal, track ambience.
+
+Mountain bike:
+Tire rotation, suspension compression, chain movement, wind, landing/jump atmosphere, and mountain ambience.
+
+Also include:
+
+- Tire screeches
+- Road noise
+- Wind
+- Camera pass-by sounds
+- Crowd ambience
+- Racing announcements in the distance
+- Emergency vehicle sirens
+- Collision impact sounds
+- Debris sounds
+- Sparks
+- Explosive impact sound
+- Environmental ambience
+
+Sound effects must be perfectly synchronized with every visible action.
+
+---
+
+VISUAL QUALITY & PHYSICS
+
+Ultra-photorealistic.
+
+Real-world vehicle proportions.
+
+Realistic tire grip and sliding physics.
+
+Realistic suspension behavior.
+
+Realistic wheel rotation.
+
+Realistic smoke and dust simulation.
+
+Realistic debris physics.
+
+Realistic reflections.
+
+Realistic shadows.
+
+Realistic atmospheric perspective.
+
+Natural motion blur.
+
+Accurate depth of field.
+
+High-detail materials.
+
+Detailed carbon fiber, metal, glass, rubber, asphalt, rocks, and vehicle paint.
+
+No cartoon appearance.
+
+No artificial-looking CGI.
+
+No distorted vehicles.
+
+No duplicated cars.
+
+No warped wheels.
+
+No floating objects.
+
+No inconsistent vehicle designs.
+
+No sudden changes in vehicle shape.
+
+No unrealistic camera clipping.
+
+No random text or malformed logos.
+
+Maintain consistent vehicle identity throughout each scene.
+
+---
+
+FINAL OUTPUT
+
+Aspect ratio: 9:16 vertical
+
+Resolution: 1080×1920 Full HD
+
+Style: Ultra-realistic cinematic blockbuster
+
+Quality: Professional motorsport commercial / Hollywood-style action trailer
+
+Pacing: Extremely energetic → intense → spectacular → epic
+
+Overall duration: approximately 35–50 seconds
+
+The final video should feel like an expensive professional motorsport advertisement combining Mustang mountain drifting, Dodge coastal highway racing, Formula racing chaos, and an extreme mountain-bike jump, with seamless transitions, realistic physics, powerful engine sounds, cinematic lighting, and breathtaking camera work.
 ```
 
 <a id="category-14"></a>
