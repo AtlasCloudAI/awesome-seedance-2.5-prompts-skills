@@ -194,6 +194,69 @@ Last verified: 2026-08-03 · Provider: Atlas Cloud
 
 ---
 
+## `happyhorse/happyhorse-1.1/image-to-video`
+
+Last verified: 2026-12-25 · Verified by: al-global-tech · Provider: MartLLM
+
+Not in the original comparison: measured later, on a different aggregator, so the
+byte-identical-prompt condition does not hold across it. Read it as a standalone
+profile, not as a fifth arm of the comparison above.
+
+The model id differs from the `alibaba/happyhorse-1.1/text-to-video` profile above
+because each aggregator namespaces by its own vendor key, and this one also lists
+the image-to-video variant the earlier profile does not cover.
+
+### Capability layer
+
+| Field | Value | How verified |
+|---|---|---|
+| Reference addressing | one input image, `image_url` | Schema |
+| Duration range | **3–15s, every integer** | `duration_seconds` enum; 5s and 3s both submitted and delivered |
+| Duration delivered | 5.16s asked 5, 3.16s asked 3 — **+0.16s constant** | Generation, both runs |
+| Resolution | `720p`, `1080p` | Schema; 720p delivered 1324×696 |
+| Aspect ratio | **not exposed**; output follows the input image | Schema; 16:9 source returned 16:9 |
+| Native audio | **AAC present even when `audio` is not sent** | Both generations, `audio` omitted |
+| Frame rate | 24 fps | `ffprobe` |
+| Prompt-length tolerance | not measured | — |
+
+⚠️ **Audio is on by default.** The `audio` boolean exists and adding it changed
+the quote by nothing (0.4752 either way at 5s), so it is not a paid add-on and
+there is no prompt to leave it out to save money. Expect a track whether the spec
+wants one or not.
+
+⚠️ **`audio` is quoted identically with and without it.** A quote is therefore not
+a way to price "silent" here.
+
+### Bias layer
+
+| Field | Value | How verified |
+|---|---|---|
+| Pencil-and-paper look | Holds well on large forms: hatching and line weight survive to the last frame | One 5s generation, four frames |
+| **Positive-only exclusions** | `only an arc of open jaws spanning the ceiling, no full skull, no eye sockets` produced **only the jaw arc** — no skull, no sockets | Second generation, one prompt |
+| Source-image fidelity | Frames 1–2 restate the input image before drawing over it; the input's own text stayed legible while being redrawn | Same generation |
+
+The exclusion result is the one worth carrying forward: this is the failure mode
+recorded against `minimax/h3` below, and happyhorse 1.1 obeyed the **positive**
+form (`an arc of jaws`) on the first attempt. That is one data point, not a claim
+that it honours negatives generally.
+
+### Known failure modes
+
+| Symptom | Detail | Handling |
+|---|---|---|
+| Content beats crowd the opening | The subject arrived by frame 2 of 5 and the pencil was gone by the last frame; later beats swallowed the setup | Keep the opening short, or move pre-roll beats into the reference image |
+| Text in the source is redrawn as texture | The input's headline was traced and then hatched through, becoming illegible by the end | Don't rely on in-image text surviving; re-add it in an editor |
+
+### Compile notes
+
+- Ask for whole seconds; a constant +0.16s appears regardless, so subtract it when
+  the target is a fixed length.
+- 3s at 720p quoted **$0.2224**, 5s at default resolution **$0.4752** on the same
+  date. Both billed exactly the quote (`quoted_cost_usd` equalled `cost_usd`).
+- No aspect-ratio parameter: frame the reference image, not the prompt.
+
+---
+
 ## What this comparison established about the method
 
 1. **Text-only specs compile almost identically across models.** With no
