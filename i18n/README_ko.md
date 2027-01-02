@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`매치컷 & 크리에이티브 이펙트`](#category-1): **1**
-- [`원테이크 촬영`](#category-2): **1**
+- [`원테이크 촬영`](#category-2): **2**
 - [`다중 이미지 참조`](#category-3): **3**
 - [`비디오 편집`](#category-4): **2**
 - [`참조 기반 튜토리얼`](#category-5): **1**
@@ -468,7 +468,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-2"></a>
 
-### 원테이크 촬영 (1)
+### 원테이크 촬영 (2)
 
 ### No. 1: 스팀펑크 태엽 장치 — 30초 원테이크
 
@@ -488,6 +488,26 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 ```text
 세련된 스팀펑크와 빈티지 미니어처 스타일의 고급스럽고 깊이 있는 시네마틱 30초 3D 모션그래픽 시퀀스로, 끊김 없이 유연하게 선회하고 관통하는 카메라 움직임을 담는다. [0-10s] 골동품 황동 시계 문자판의 매크로 클로즈업이 층층이 펼쳐지며 서로 맞물려 회전하는 톱니바퀴 링과 볼류메트릭 안개로 변한다. 카메라가 톱니바퀴 사이를 뚫고 내려가고, 낡고 오래된 책이 쌓인 미니어처 협곡에서 기계식 오니솝터가 나선을 그리며 솟아오른다. [10-20s] 카메라가 오니솝터를 따라 앞으로 미끄러지며, 질주하는 기계 말의 빛을 투사하는 빠르게 회전하는 화려한 황동 조트로프 속으로 매끄럽게 들어간다. 그 빛이 튀어나오면서 장면은 톱니바퀴 숲을 가로지르는, 반짝이는 구리 레일 위의 황동 공중 케이블카로 바뀌고, 시네마틱한 골든아워 빛에 잠긴다. [20-30s] 카메라가 우아하게 아래로 팬하면, 그 아래로 유리 질감의 짙푸른 파도를 가르는 정교한 태엽 목조 범선이 나타나고, 이는 별빛 아래 크리스털 광맥 능선을 등불을 든 탐험가 실루엣이 걸어가는 빛나는 거대한 달로 변모한다. 카메라는 몽환적인 구름 사이로 매끄럽게 나선을 그리며 째깍이는 황동 시계 문자판으로 되돌아온다. 초사실적인 기계 질감, 풍부한 황동과 금빛 톤, 시네마틱한 얕은 심도, 부드럽고 이음매 없는 관통 카메라워크, 웅장하고 환상적인 모험 분위기.
+```
+
+### No. 2: 손바닥의 나침반에서 일출 능선까지 한 번에 뒤로 빠지기
+
+- **Category:** `원테이크 촬영`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `ko`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+펼친 손바닥의 황동 나침반에서 일출 능선의 등산객까지, 8초 동안 이어지는 연속 돌리 백. 0.8초에는 나침반이 전경을 채우고, 7.2초에는 등산객이 산 앞에서 작아지며, 마지막 와이드 샷은 안정되게 멈춘다.
+
+#### Prompt
+
+```text
+펼친 손바닥 위 황동 나침반의 클로즈업으로 시작한 뒤, 카메라를 뒤로 빼며 일출 능선 위의 등산객을 보여 준다. 하나의 연속된 움직임으로 안정된 와이드 샷에서 끝난다. 바람, 멀리 새소리.
 ```
 
 <a id="category-3"></a>

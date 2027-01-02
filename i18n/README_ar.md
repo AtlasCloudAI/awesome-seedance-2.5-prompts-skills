@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`القطع المتطابق والمؤثرات الإبداعية`](#category-1): **1**
-- [`التصوير بلقطة واحدة متواصلة`](#category-2): **1**
+- [`التصوير بلقطة واحدة متواصلة`](#category-2): **2**
 - [`مرجع متعدد الصور`](#category-3): **3**
 - [`تحرير الفيديو`](#category-4): **2**
 - [`درس تعليمي موجّه بالمراجع`](#category-5): **1**
@@ -468,7 +468,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-2"></a>
 
-### التصوير بلقطة واحدة متواصلة (1)
+### التصوير بلقطة واحدة متواصلة (2)
 
 ### No. 1: آلية ساعة ستيمبانك — لقطة واحدة 30 ثانية
 
@@ -488,6 +488,26 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 ```text
 تسلسل رسوم متحركة ثلاثي الأبعاد راقٍ وسينمائي بامتياز مدته 30 ثانية، بأسلوب ستيمبانك مصقول ومصغّرات عتيقة، بحركة كاميرا دائرية سلسة ومتواصلة تخترق العناصر. [0-10s] لقطة ماكرو مقرّبة لوجه ساعة نحاسية عتيقة تتفتّح طبقةً تلو الأخرى إلى حلقات تروس دوّارة متعاشقة وضباب حجمي. تخترق الكاميرا نزولًا عبر التروس؛ وتصعد طائرة مجنّحة ميكانيكية في حركة حلزونية من وادٍ مصغّر مكوّن من أكوام كتب قديمة بالية. [10-20s] تنساب الكاميرا إلى الأمام متتبّعة الطائرة المجنّحة، لتعبر بسلاسة إلى زوتروب نحاسي مزخرف يدور بسرعة ويعرض ضوء خيول ميكانيكية تعدو. يقفز الضوء إلى الخارج فيتحول المشهد إلى عربة تلفريك نحاسية طافية على قضبان نحاسية متلألئة تعبر غابة من التروس، تغمرها إضاءة الساعة الذهبية السينمائية. [20-30s] تميل الكاميرا برشاقة إلى الأسفل؛ فتظهر في الأسفل سفينة شراعية خشبية بديعة تعمل بآلية ساعة تشقّ أمواجًا زرقاء داكنة بملمس زجاجي، تتحول إلى قمر عملاق متوهّج تظهر عليه صور ظلية لمستكشفين يحملون فوانيس يجوبون حافة عرق بلوري تحت النجوم. تعود الكاميرا بحركة حلزونية سلسة عبر سحب أثيرية إلى وجه الساعة النحاسية النابض بالتكتكة. ملمس ميكانيكي شديد الواقعية، درجات نحاسية وذهبية غنية، عمق ميدان ضحل سينمائي، حركة كاميرا اختراقية سلسة متصلة، أجواء مغامرة خيالية ملحمية.
+```
+
+### No. 2: من بوصلة نحاسية إلى حافة شروق في سحب واحد متواصل
+
+- **Category:** `التصوير بلقطة واحدة متواصلة`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `ar`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+سحب كاميرا متواصل لثماني ثوانٍ من بوصلة نحاسية في كف مفتوحة إلى متجول على حافة جبل عند الشروق. عند 0.8 ث تملأ البوصلة المقدمة، وعند 7.2 ث يصبح المتجول صغيراً أمام الجبال، واللقطة الواسعة الأخيرة تستقر.
+
+#### Prompt
+
+```text
+ابدأ بلقطة قريبة لبوصلة نحاسية في كف مفتوحة، ثم اسحب الكاميرا إلى الخلف لتكشف متجولاً على حافة جبل عند الشروق. حركة واحدة متواصلة تنتهي بلقطة واسعة مستقرة. ريح، وطيور بعيدة.
 ```
 
 <a id="category-3"></a>

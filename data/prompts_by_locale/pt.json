@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "pt",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "De uma bússola de latão à crista do nascer do sol num único recuo",
+    "description": "Um dolly atrás contínuo de oito segundos, de uma bússola de latão numa palma aberta até um caminhante numa crista ao nascer do sol. Aos 0,8 s a bússola ocupa o primeiro plano; aos 7,2 s o caminhante está pequeno diante das montanhas e o plano aberto final estabiliza.",
+    "prompt": "Começa em close numa bússola de latão numa palma aberta e faz dolly atrás para revelar um caminhante numa crista ao nascer do sol. Um único movimento contínuo que termina num plano aberto estável. Vento, pássaros distantes.",
+    "category": "Cinematografia em plano-sequência",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "pt",
+    "featured": false
   }
 ]

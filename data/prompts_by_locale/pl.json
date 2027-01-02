@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "pl",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Od mosiężnego kompasu do grani o wschodzie w jednym ciągłym odjeździe",
+    "description": "Ciągły ośmiosekundowy odjazd od mosiężnego kompasu na otwartej dłoni do wędrowca na grani o wschodzie słońca. Przy 0,8 s kompas wypełnia pierwszy plan; przy 7,2 s wędrowiec jest mały na tle gór, a końcowy plan szeroki się uspokaja.",
+    "prompt": "Zacznij od zbliżenia mosiężnego kompasu na otwartej dłoni, potem odjedź kamerą, aby odsłonić wędrowca na grani o wschodzie słońca. Jeden ciągły ruch, który kończy się stabilnym planem szerokim. Wiatr, dalekie ptaki.",
+    "category": "Zdjęcia w jednym ujęciu",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "pl",
+    "featured": false
   }
 ]

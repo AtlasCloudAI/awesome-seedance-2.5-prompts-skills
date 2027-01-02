@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "de",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Von einem Messingkompass zum Sonnenaufgangsgrat in einer durchgehenden Rückfahrt",
+    "description": "Eine durchgehende achtsekündige Kamerarückfahrt von einem Messingkompass in einer offenen Handfläche zu einer wandernden Person auf einem Grat im Sonnenaufgang. Bei 0,8 s füllt der Kompass den Vordergrund; bei 7,2 s ist die Person klein vor den Bergen, und die weite Einstellung kommt zur Ruhe.",
+    "prompt": "Beginne nah an einem Messingkompass in einer offenen Handfläche und fahre zurück, bis eine wandernde Person auf einem Grat im Sonnenaufgang sichtbar wird. Eine durchgehende Bewegung, die in einer ruhigen Weiteinstellung endet. Wind, ferne Vögel.",
+    "category": "One-Take-Kameraführung",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "de",
+    "featured": false
   }
 ]

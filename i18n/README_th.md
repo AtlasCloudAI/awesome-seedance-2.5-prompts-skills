@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`แมตช์คัต & เอฟเฟกต์สร้างสรรค์`](#category-1): **1**
-- [`การถ่ายทำแบบวันเทค`](#category-2): **1**
+- [`การถ่ายทำแบบวันเทค`](#category-2): **2**
 - [`การอ้างอิงหลายภาพ`](#category-3): **3**
 - [`การตัดต่อวิดีโอ`](#category-4): **2**
 - [`บทเรียนแบบมีภาพอ้างอิง`](#category-5): **1**
@@ -468,7 +468,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-2"></a>
 
-### การถ่ายทำแบบวันเทค (1)
+### การถ่ายทำแบบวันเทค (2)
 
 ### No. 1: กลไกนาฬิกาสตีมพังก์ — วันเทก 30 วินาที
 
@@ -488,6 +488,26 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 ```text
 ซีเควนซ์โมชันกราฟิก 3D ระดับพรีเมียมสไตล์ภาพยนตร์ลึกล้ำ ความยาว 30 วินาที ในสไตล์สตีมพังก์ประณีตและโมเดลจิ๋ววินเทจ ด้วยการโคจรลื่นไหลต่อเนื่องและการเคลื่อนกล้องทะลุผ่าน [0-10s] โคลสอัปมาโครของหน้าปัดนาฬิกาทองเหลืองโบราณที่คลี่ออกทีละชั้นกลายเป็นวงเฟืองหมุนขบกันและหมอกหนา กล้องเจาะทะลุลงไประหว่างเฟือง เครื่องบินปีกกลไก (ornithopter) ทะยานหมุนวนขึ้นจากหุบเขาจิ๋วที่ทำจากหนังสือเก่าทรุดโทรมซ้อนกัน [10-20s] กล้องเลื่อนไปข้างหน้าตามเครื่องบินปีกกลไก ผ่านเข้าไปอย่างไร้รอยต่อสู่ซูโอโทรป (zoetrope) ทองเหลืองประดับประดาที่หมุนเร็วฉายแสงเป็นรูปม้ากลไกควบตะบึง แสงนั้นกระโจนออกมาและฉากกลายเป็นกระเช้าลอยฟ้าทองเหลืองบนรางทองแดงระยิบระยับที่แล่นผ่านป่าเฟือง อาบด้วยแสงโกลเดนอาวร์แบบภาพยนตร์ [20-30s] กล้องแพนลงอย่างสง่างาม ด้านล่างปรากฏเรือใบไม้กลไกอันวิจิตรที่แล่นตัดคลื่นสีน้ำเงินเข้มผิวคล้ายแก้ว ซึ่งแปรเปลี่ยนเป็นดวงจันทร์ยักษ์เรืองแสง โดยมีเงาของนักสำรวจถือโคมไฟเดินป่ายไปตามสันเขาแนวผลึกใต้แสงดาว กล้องหมุนวนอย่างนุ่มนวลย้อนกลับผ่านหมู่เมฆพิสุทธิ์สู่หน้าปัดนาฬิกาทองเหลืองที่เดินติ๊กต่อก เท็กซ์เจอร์กลไกเหนือจริง โทนทองเหลืองและทองคำเข้มข้น ระยะชัดตื้นแบบภาพยนตร์ การเคลื่อนกล้องทะลุผ่านลื่นไหลไร้รอยต่อ บรรยากาศการผจญภัยแฟนตาซีอันยิ่งใหญ่
+```
+
+### No. 2: ดอลลี่ถอยจากเข็มทิศทองเหลืองสู่สันเขาพระอาทิตย์ขึ้นในช็อตเดียว
+
+- **Category:** `การถ่ายทำแบบวันเทค`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `th`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+ดอลลี่ถอยต่อเนื่องแปดวินาที จากเข็มทิศทองเหลืองในฝ่ามือที่แบออก ไปสู่นักเดินป่าบนสันเขาตอนพระอาทิตย์ขึ้น วินาทีที่ 0.8 เข็มทิศเต็มเฟรมหน้า และวินาทีที่ 7.2 นักเดินป่าตัวเล็กเมื่อเทียบกับภูเขา ช็อตกว้างสุดท้ายหยุดนิ่ง
+
+#### Prompt
+
+```text
+เริ่มที่ภาพใกล้ของเข็มทิศทองเหลืองในฝ่ามือที่แบออก แล้วดอลลี่ถอยเพื่อเผยนักเดินป่าบนสันเขาตอนพระอาทิตย์ขึ้น การเคลื่อนกล้องเดียวที่ต่อเนื่อง และจบที่ภาพกว้างที่นิ่ง เสียงลม เสียงนกไกลๆ
 ```
 
 <a id="category-3"></a>

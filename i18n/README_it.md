@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Uno stile pubblicitario luminoso e colorato con biscotti alla frutta come protag
 
 
 - [`Match-cut ed effetti creativi`](#category-1): **1**
-- [`Cinematografia in piano sequenza`](#category-2): **1**
+- [`Cinematografia in piano sequenza`](#category-2): **2**
 - [`Riferimento multi-immagine`](#category-3): **3**
 - [`Montaggio video`](#category-4): **2**
 - [`Tutorial guidato da riferimenti`](#category-5): **1**
@@ -468,7 +468,7 @@ Un cortometraggio cinematografico e frenetico con match-cut sincronizzato a un r
 
 <a id="category-2"></a>
 
-### Cinematografia in piano sequenza (1)
+### Cinematografia in piano sequenza (2)
 
 ### No. 1: Meccanismo a orologeria steampunk — piano sequenza di 30 s
 
@@ -488,6 +488,26 @@ Una sequenza 3D di 30 secondi in miniatura steampunk con movimenti di camera con
 
 ```text
 Una sequenza di motion graphics 3D di 30 secondi, di alta gamma e profondamente cinematografica, in un raffinato stile steampunk e da miniatura vintage, con un orbitare fluido e continuo e movimenti di camera che attraversano gli elementi. [0-10s] Primo piano macro del quadrante di un antico orologio di ottone che si dispiega strato dopo strato in anelli di ingranaggi che ruotano e si incastrano, tra nebbia volumetrica. La camera si tuffa attraverso gli ingranaggi; un ornitottero meccanico sale a spirale da un canyon in miniatura di vecchi libri logori e impilati. [10-20s] La camera avanza scivolando seguendo l'ornitottero e penetra senza stacchi in un ornato zootropio di ottone che gira ad alta velocità e proietta la luce di cavalli meccanici al galoppo. La luce balza fuori e la scena diventa una funivia di ottone che fluttua su scintillanti rotaie di rame attraverso una foresta di ingranaggi, immersa in una luce cinematografica dell'ora dorata. [20-30s] La camera scende con eleganza; sotto compare uno squisito veliero di legno a orologeria che fende onde dalla texture vitrea blu profondo, che si trasformano in una gigantesca luna luminosa con sagome di esploratori che reggono lanterne mentre attraversano una cresta di venature di cristallo sotto le stelle. La camera risale a spirale, con dolcezza, attraverso nuvole eteree fino al quadrante di ottone che ticchetta. Texture meccaniche iperrealistiche, ricchi toni di ottone e oro, scarsa profondità di campo cinematografica, movimenti di camera fluidi che attraversano gli elementi senza stacchi, atmosfera epica di avventura fantastica.
+```
+
+### No. 2: Da una bussola d'ottone al crinale dell'alba in un'unica carrellata indietro
+
+- **Category:** `Cinematografia in piano sequenza`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `it`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Una carrellata indietro continua di otto secondi, da una bussola d'ottone nel palmo aperto a un escursionista su un crinale all'alba. A 0,8 s la bussola riempie il primo piano; a 7,2 s l'escursionista è piccolo contro le montagne e il campo lungo finale si stabilizza.
+
+#### Prompt
+
+```text
+Inizia in primo piano su una bussola d'ottone in un palmo aperto, poi carrellata indietro per rivelare un escursionista su un crinale all'alba. Un unico movimento continuo che termina su un campo lungo stabile. Vento, uccelli lontani.
 ```
 
 <a id="category-3"></a>

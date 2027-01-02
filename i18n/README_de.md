@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Ein heller, farbenfroher Werbestil mit Frucht-Keksen als Hauptdarsteller, in vie
 
 
 - [`Match-Cut & kreative Effekte`](#category-1): **1**
-- [`One-Take-Kameraführung`](#category-2): **1**
+- [`One-Take-Kameraführung`](#category-2): **2**
 - [`Multi-Bild-Referenz`](#category-3): **3**
 - [`Videobearbeitung`](#category-4): **2**
 - [`Referenzgeführtes Tutorial`](#category-5): **1**
@@ -468,7 +468,7 @@ Ein rasanter, cinematischer Match-Cut-Kurzfilm, synchron zu einem treibenden Ele
 
 <a id="category-2"></a>
 
-### One-Take-Kameraführung (1)
+### One-Take-Kameraführung (2)
 
 ### No. 1: Steampunk-Uhrwerk – 30s One-Take
 
@@ -488,6 +488,26 @@ Eine 30-sekündige Steampunk-Miniatur-3D-Sequenz mit durchgehend umkreisenden, h
 
 ```text
 Eine hochwertige, tief cinematische 30-sekündige 3D-Motion-Graphics-Sequenz in edlem Steampunk- und Vintage-Miniatur-Stil, mit durchgehend fließendem Umkreisen und hindurchgleitenden Kamerafahrten. [0-10s] Makro-Nahaufnahme eines antiken Messing-Zifferblatts, das sich Schicht für Schicht in ineinandergreifende, rotierende Zahnradringe und volumetrischen Nebel entfaltet. Die Kamera stößt nach unten durch die Zahnräder hindurch; ein mechanischer Ornithopter schraubt sich aus einem Miniatur-Canyon gestapelter, verwitterter alter Bücher empor. [10-20s] Die Kamera gleitet nach vorn und verfolgt den Ornithopter, geht nahtlos in ein schnell rotierendes, kunstvoll verziertes Messing-Zoetrop über, das das Licht galoppierender mechanischer Pferde projiziert. Das Licht springt hervor und die Szene wird zu einer schwebenden Messing-Seilbahn auf schimmernden Kupferschienen durch einen Wald aus Zahnrädern, gebadet in cinematischem Licht der goldenen Stunde. [20-30s] Die Kamera schwenkt elegant nach unten; darunter erscheint ein exquisites hölzernes Uhrwerk-Segelschiff, das tiefblaue, glasartig strukturierte Wellen durchschneidet, welche sich in einen leuchtenden riesigen Mond verwandeln, über den laternentragende Entdecker-Silhouetten unter Sternen einen Grat aus Kristalladern erklimmen. Die Kamera schraubt sich sanft durch ätherische Wolken zurück zum tickenden Messing-Zifferblatt. Hyperreale mechanische Texturen, satte Messing- und Goldtöne, cinematische geringe Schärfentiefe, geschmeidige, nahtlose Durchflug-Kameraarbeit, epische, fantastische Abenteueratmosphäre.
+```
+
+### No. 2: Von einem Messingkompass zum Sonnenaufgangsgrat in einer durchgehenden Rückfahrt
+
+- **Category:** `One-Take-Kameraführung`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `de`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Eine durchgehende achtsekündige Kamerarückfahrt von einem Messingkompass in einer offenen Handfläche zu einer wandernden Person auf einem Grat im Sonnenaufgang. Bei 0,8 s füllt der Kompass den Vordergrund; bei 7,2 s ist die Person klein vor den Bergen, und die weite Einstellung kommt zur Ruhe.
+
+#### Prompt
+
+```text
+Beginne nah an einem Messingkompass in einer offenen Handfläche und fahre zurück, bis eine wandernde Person auf einem Grat im Sonnenaufgang sichtbar wird. Eine durchgehende Bewegung, die in einer ruhigen Weiteinstellung endet. Wind, ferne Vögel.
 ```
 
 <a id="category-3"></a>

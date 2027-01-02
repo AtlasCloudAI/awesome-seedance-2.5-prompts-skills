@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "id",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Dari kompas kuningan ke punggungan matahari terbit dalam satu tarikan mundur",
+    "description": "Dolly mundur terus-menerus selama delapan detik, dari kompas kuningan di telapak tangan terbuka ke pendaki di punggungan saat matahari terbit. Pada 0,8 d kompas mengisi latar depan; pada 7,2 d pendaki kecil di depan pegunungan, dan bidikan lebar akhir berhenti stabil.",
+    "prompt": "Mulai dari close-up kompas kuningan di telapak tangan yang terbuka, lalu dolly mundur untuk memperlihatkan seorang pendaki di punggungan saat matahari terbit. Satu gerakan berkelanjutan yang berakhir pada bidikan lebar yang stabil. Angin, burung di kejauhan.",
+    "category": "Sinematografi Satu Pengambilan",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "id",
+    "featured": false
   }
 ]

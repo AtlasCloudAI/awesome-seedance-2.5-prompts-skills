@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 一個經過整理的 Seedance 2.5 影片提示詞庫，以及可安裝的 **Seedance 2.5 Skill**。這個 Agent Skill 可以最佳化提示詞、視需要規劃並檢查 Storyboard，並生成可控影片。Storyboard 圖片預設使用 Seedream 5.0 Pro，目前影片生成預設使用 Seedance 2.0；只有所選服務商實際提供 Seedance 2.5 時，才切換到 2.5。
 
@@ -173,9 +173,9 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 | 指標 | 數量 |
 |--------|-------|
-| 提示詞總數 | **150** |
+| 提示詞總數 | **151** |
 | 分類數 | **33** |
-| 預覽影片數 | **50** |
+| 預覽影片數 | **51** |
 | 最後更新 | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 
 - [`匹配剪輯與創意特效`](#category-1): **1**
-- [`一鏡到底運鏡`](#category-2): **1**
+- [`一鏡到底運鏡`](#category-2): **2**
 - [`多圖參考`](#category-3): **3**
 - [`影片剪輯`](#category-4): **2**
 - [`參考圖引導教學`](#category-5): **1**
@@ -468,7 +468,7 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 <a id="category-2"></a>
 
-### 一鏡到底運鏡 (1)
+### 一鏡到底運鏡 (2)
 
 ### No. 1: 蒸汽龐克發條機械 —— 30 秒一鏡到底
 
@@ -488,6 +488,26 @@ npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill universa
 
 ```text
 一段高端、極具電影感的 30 秒 3D 動態影像，採用精緻的蒸汽龐克與復古微縮風格，運用持續流暢的環繞與穿越式運鏡。[0-10s] 一枚古董黃銅鐘面的微距特寫，層層展開為相互咬合、轉動的齒輪環與體積霧。鏡頭向下穿透齒輪；一架機械撲翼機從一座由風化舊書堆疊而成的微縮峽谷中盤旋而上。[10-20s] 鏡頭向前滑行跟拍撲翼機，無縫穿入一座飛速旋轉、裝飾華麗的黃銅走馬燈，投射出奔騰的機械駿馬光影。光影躍出，畫面化為一輛黃銅懸浮纜車，行駛在閃爍的銅軌上，穿越齒輪森林，沐浴在電影感的黃金時刻光線中。[20-30s] 鏡頭優雅地向下搖；下方現出一艘精緻的發條木質帆船，破開深藍色、玻璃質感的波浪，波浪又幻化為一輪發光的巨月，手持燈籠的探險者剪影正在星空下跋涉於水晶礦脈的山脊之上。鏡頭順暢地螺旋穿回縹緲雲層，回到滴答作響的黃銅鐘面。超寫實的機械質感，濃郁的黃銅與金色調，電影級淺景深，流暢無縫的穿越式運鏡，史詩般的奇幻冒險氛圍。
+```
+
+### No. 2: 從掌心的指南針後拉到日出山脊
+
+- **分類:** `一鏡到底運鏡`
+- **來源:** `community`
+- **作者:** Seedance AI (@maomaotocome)
+- **語言:** `zh-TW`
+- **影片:** [查看](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### 描述
+
+用一個連續後拉鏡頭，在八秒內從掌心特寫過渡到山脊遠景。約 0.8 秒時黃銅指南針佔據前景，到 7.2 秒時登山者在群山前變得很小，最後的遠景停穩。
+
+#### 提示詞
+
+```text
+從攤開的掌心裡一枚黃銅指南針的特寫開始，然後向後移動鏡頭，展現日出時山脊上的一名徒步者。鏡頭連續運動，最後停在穩定的遠景。風聲，遠處的鳥鳴。
 ```
 
 <a id="category-3"></a>

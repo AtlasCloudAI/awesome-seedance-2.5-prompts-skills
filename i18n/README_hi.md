@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 
 - [`मैच-कट और रचनात्मक प्रभाव`](#category-1): **1**
-- [`वन-टेक सिनेमैटोग्राफी`](#category-2): **1**
+- [`वन-टेक सिनेमैटोग्राफी`](#category-2): **2**
 - [`मल्टी-इमेज रेफरेंस`](#category-3): **3**
 - [`वीडियो एडिटिंग`](#category-4): **2**
 - [`रेफरेंस-गाइडेड ट्यूटोरियल`](#category-5): **1**
@@ -468,7 +468,7 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 <a id="category-2"></a>
 
-### वन-टेक सिनेमैटोग्राफी (1)
+### वन-टेक सिनेमैटोग्राफी (2)
 
 ### No. 1: स्टीमपंक क्लॉकवर्क — 30 सेकंड वन-टेक
 
@@ -488,6 +488,26 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 ```text
 परिष्कृत स्टीमपंक और विंटेज-मिनिएचर शैली में एक उच्च-स्तरीय, गहराई से सिनेमैटिक 30-सेकंड का 3D मोशन-ग्राफिक्स सीक्वेंस, निरंतर तरल परिक्रमा और आर-पार गुज़रते कैमरा मूवमेंट के साथ। [0-10s] एक प्राचीन पीतल की घड़ी के चेहरे का मैक्रो क्लोज़-अप जो परत-दर-परत खुलकर आपस में जुड़े घूमते गियर-छल्लों और वॉल्यूमेट्रिक कोहरे में बदल जाता है। कैमरा गियरों के बीच से नीचे भेदता है; पुरानी जर्जर किताबों से भरी एक मिनिएचर घाटी से एक यांत्रिक ऑर्निथॉप्टर सर्पिल में ऊपर उठता है। [10-20s] कैमरा ऑर्निथॉप्टर का पीछा करते हुए आगे सरकता है, और निर्बाध रूप से एक तेज़ी से घूमते अलंकृत पीतल के ज़ोइट्रोप में प्रवेश करता है जो सरपट दौड़ते यांत्रिक-घोड़े की रोशनी प्रक्षेपित करता है। रोशनी बाहर छलांग लगाती है और दृश्य गियरों के जंगल के बीच चमकती तांबे की पटरियों पर तैरती एक पीतल की केबल कार बन जाता है, जो सिनेमैटिक गोल्डन-आवर रोशनी में नहाई हुई है। [20-30s] कैमरा शालीनता से नीचे पैन करता है; नीचे एक उत्कृष्ट क्लॉकवर्क लकड़ी का पालदार जहाज़ प्रकट होता है जो गहरे-नीले काँच-बनावट वाली लहरों को चीरता है, जो एक चमकते विशाल चंद्रमा में रूपांतरित हो जाती हैं जिसमें लालटेन थामे खोजकर्ताओं की छायाकृतियाँ तारों तले एक क्रिस्टल-शिरा वाली चोटी पर पदयात्रा करती हैं। कैमरा सहजता से अलौकिक बादलों के बीच से सर्पिल में वापस टिक-टिक करती पीतल की घड़ी के चेहरे तक लौटता है। अति-यथार्थ यांत्रिक बनावटें, समृद्ध पीतल और सुनहरे रंग, सिनेमैटिक उथली गहराई-क्षेत्र, सहज निर्बाध आर-पार कैमरावर्क, महाकाव्यात्मक काल्पनिक साहसिक वातावरण।
+```
+
+### No. 2: खुली हथेली के पीतल के कंपास से सूर्योदय की पहाड़ी तक एक निरंतर पुलबैक
+
+- **Category:** `वन-टेक सिनेमैटोग्राफी`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `hi`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+खुली हथेली में पीतल के कंपास से सूर्योदय की चोटी पर खड़े हाइकर तक आठ सेकंड का एक निरंतर डॉली बैक। 0.8 सेकंड पर कंपास अग्रभूमि भरता है; 7.2 सेकंड पर हाइकर पहाड़ों के सामने छोटा है, और अंतिम वाइड शॉट स्थिर होकर रुकता है।
+
+#### Prompt
+
+```text
+खुली हथेली में एक पीतल के कंपास के क्लोज़-अप से शुरू करें, फिर डॉली बैक करके सूर्योदय में पहाड़ी पर एक हाइकर दिखाएँ। एक निरंतर गति जो स्थिर वाइड शॉट पर समाप्त हो। हवा, दूर के पक्षी।
 ```
 
 <a id="category-3"></a>

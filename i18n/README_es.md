@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Un estilo publicitario luminoso y colorido con galletas afrutadas como protagoni
 
 
 - [`Match-cut y efectos creativos`](#category-1): **1**
-- [`Cinematografía en plano secuencia`](#category-2): **1**
+- [`Cinematografía en plano secuencia`](#category-2): **2**
 - [`Referencia con múltiples imágenes`](#category-3): **3**
 - [`Edición de video`](#category-4): **2**
 - [`Tutorial guiado por referencias`](#category-5): **1**
@@ -468,7 +468,7 @@ Un cortometraje cinematográfico y trepidante con match-cut sincronizado a un ri
 
 <a id="category-2"></a>
 
-### Cinematografía en plano secuencia (1)
+### Cinematografía en plano secuencia (2)
 
 ### No. 1: Mecanismo de relojería steampunk — plano secuencia de 30 s
 
@@ -488,6 +488,26 @@ Una secuencia 3D de 30 segundos en miniatura steampunk con movimientos de cámar
 
 ```text
 Una secuencia de motion graphics 3D de 30 segundos, de alta gama y profundamente cinematográfica, en un refinado estilo steampunk y de miniatura vintage, con un orbitar fluido y continuo y movimientos de cámara que atraviesan los elementos. [0-10s] Primer plano macro de la esfera de un antiguo reloj de latón que se despliega capa a capa en anillos de engranajes que giran y encajan entre sí, entre niebla volumétrica. La cámara se hunde a través de los engranajes; un ornitóptero mecánico asciende en espiral desde un cañón en miniatura de viejos libros desgastados y apilados. [10-20s] La cámara avanza deslizándose siguiendo al ornitóptero y penetra sin cortes en un ornamentado zoótropo de latón que gira a toda velocidad y proyecta la luz de caballos mecánicos al galope. La luz salta hacia fuera y la escena se convierte en un teleférico de latón flotando sobre relucientes raíles de cobre a través de un bosque de engranajes, bañado por una luz cinematográfica de hora dorada. [20-30s] La cámara desciende con elegancia; abajo aparece un exquisito velero de madera de relojería surcando olas de textura vítrea azul profundo, que se transforman en una gigantesca luna luminosa con siluetas de exploradores portando faroles que atraviesan una cresta de vetas de cristal bajo las estrellas. La cámara regresa en espiral, con suavidad, a través de nubes etéreas hasta la esfera de latón que hace tictac. Texturas mecánicas hiperrealistas, ricos tonos de latón y oro, poca profundidad de campo cinematográfica, movimientos de cámara suaves que atraviesan los elementos sin cortes, atmósfera épica de aventura fantástica.
+```
+
+### No. 2: De una brújula de latón a la cresta del amanecer en un solo retroceso
+
+- **Category:** `Cinematografía en plano secuencia`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `es`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Un dolly atrás continuo de ocho segundos, desde una brújula de latón en una palma abierta hasta un senderista en una cresta al amanecer. A los 0,8 s la brújula llena el primer plano; a los 7,2 s el senderista es pequeño frente a las montañas y el plano general final se asienta.
+
+#### Prompt
+
+```text
+Empieza en un primer plano de una brújula de latón en una palma abierta y haz un dolly atrás para revelar a un senderista en una cresta al amanecer. Un solo movimiento continuo que termina en un plano general estable. Viento y pájaros lejanos.
 ```
 
 <a id="category-3"></a>

@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "sv",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Från en mässingskompass till en ås i soluppgång i en enda åkning bakåt",
+    "description": "En sammanhängande åtta sekunders dolly bakåt, från en mässingskompass i en öppen handflata till en vandrare på en ås i soluppgång. Vid 0,8 s fyller kompassen förgrunden; vid 7,2 s är vandraren liten mot bergen och den sista vida bilden stannar.",
+    "prompt": "Börja nära en mässingskompass i en öppen handflata och åk sedan bakåt för att visa en vandrare på en ås i soluppgång. En sammanhängande rörelse som slutar i en stabil vid bild. Vind, avlägsna fåglar.",
+    "category": "Filmfoto i en tagning",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "sv",
+    "featured": false
   }
 ]

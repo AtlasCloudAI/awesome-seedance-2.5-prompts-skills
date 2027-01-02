@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Kahramanı meyveli kurabiyeler olan, dört çeşitte — çilek, elma, üzüm ve
 
 
 - [`Match-cut ve yaratıcı efektler`](#category-1): **1**
-- [`Tek çekimde sinematografi`](#category-2): **1**
+- [`Tek çekimde sinematografi`](#category-2): **2**
 - [`Çoklu görsel referans`](#category-3): **3**
 - [`Video düzenleme`](#category-4): **2**
 - [`Referans rehberli eğitim`](#category-5): **1**
@@ -468,7 +468,7 @@ Enerjik bir elektronik ritme senkronlanmış, hızlı tempolu, sinematik bir mat
 
 <a id="category-2"></a>
 
-### Tek çekimde sinematografi (1)
+### Tek çekimde sinematografi (2)
 
 ### No. 1: Steampunk Saat Mekanizması — 30 sn Tek Çekim
 
@@ -488,6 +488,26 @@ Kesintisiz yörüngesel ve nesnelerin içinden geçen kamera hareketleriyle 30 s
 
 ```text
 Zarif steampunk ve nostaljik minyatür tarzında, sürekli akıcı yörüngesel ve nesnelerin içinden geçen kamera hareketleriyle, üst düzey, derinlemesine sinematik 30 saniyelik bir 3D hareketli grafik sekansı. [0-10s] Antika pirinç bir saat kadranının makro yakın çekimi, kat kat açılarak birbirine geçen dönen dişli halkalarına ve hacimsel sise dönüşür. Kamera dişlilerin arasından aşağı doğru dalar; mekanik bir ornitopter, üst üste yığılmış yıpranmış eski kitaplardan oluşan minyatür bir kanyondan spiral çizerek yukarı süzülür. [10-20s] Kamera ornitopteri takip ederek ileri süzülür ve hızla dönen, süslü pirinç bir zoetropun içine kusursuzca geçer; zoetrop dörtnala koşan mekanik atların ışığını yansıtır. Işık dışarı fırlar ve sahne, dişli ormanının içinden pırıldayan bakır raylar üzerinde süzülen pirinç bir teleferik kabinine dönüşür, sinematik altın saat ışığına gömülüdür. [20-30s] Kamera zarifçe aşağı doğru döner; aşağıda, cam dokulu koyu mavi dalgaları yaran zarif, saat mekanizmalı ahşap bir yelkenli belirir; bu dalgalar, yıldızların altında kristal damarlı bir sırtta fener taşıyan kaşif siluetlerinin bulunduğu, parlayan dev bir aya dönüşür. Kamera eterik bulutların arasından yumuşakça spiral çizerek tıklayan pirinç saat kadranına geri döner. Hiper-gerçekçi mekanik dokular, zengin pirinç ve altın tonları, sinematik sığ alan derinliği, yumuşak ve kusursuz, nesnelerin içinden geçen kamera işçiliği, epik, masalsı macera atmosferi.
+```
+
+### No. 2: Pirinç pusuladan gün doğumu sırtına tek sürekli geri çekiliş
+
+- **Category:** `Tek çekimde sinematografi`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `tr`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Açık avuçtaki pirinç pusuladan gün doğumunda sırttaki bir yürüyüşçüye sekiz saniyelik kesintisiz dolly back. 0,8 saniyede pusula ön planı doldurur; 7,2 saniyede yürüyüşçü dağların önünde küçüktür ve son geniş plan durup oturur.
+
+#### Prompt
+
+```text
+Açık bir avuçtaki pirinç pusulanın yakın planıyla başla, sonra gün doğumunda bir sırtta duran yürüyüşçüyü göstermek için geriye dolly yap. Kararlı bir geniş planda biten tek sürekli hareket. Rüzgar, uzaktaki kuşlar.
 ```
 
 <a id="category-3"></a>

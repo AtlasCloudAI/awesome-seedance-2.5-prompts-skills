@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "it",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Da una bussola d'ottone al crinale dell'alba in un'unica carrellata indietro",
+    "description": "Una carrellata indietro continua di otto secondi, da una bussola d'ottone nel palmo aperto a un escursionista su un crinale all'alba. A 0,8 s la bussola riempie il primo piano; a 7,2 s l'escursionista è piccolo contro le montagne e il campo lungo finale si stabilizza.",
+    "prompt": "Inizia in primo piano su una bussola d'ottone in un palmo aperto, poi carrellata indietro per rivelare un escursionista su un crinale all'alba. Un unico movimento continuo che termina su un campo lungo stabile. Vento, uccelli lontani.",
+    "category": "Cinematografia in piano sequenza",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "it",
+    "featured": false
   }
 ]

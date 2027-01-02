@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ Phong cách quảng cáo tươi sáng, đầy màu sắc với bánh quy trái c
 
 
 - [`Match-Cut & Hiệu ứng sáng tạo`](#category-1): **1**
-- [`Quay một cú máy liên tục`](#category-2): **1**
+- [`Quay một cú máy liên tục`](#category-2): **2**
 - [`Tham chiếu nhiều ảnh`](#category-3): **3**
 - [`Chỉnh sửa video`](#category-4): **2**
 - [`Hướng dẫn theo ảnh tham chiếu`](#category-5): **1**
@@ -468,7 +468,7 @@ Một phim ngắn match-cut mang phong cách điện ảnh, nhịp độ nhanh, 
 
 <a id="category-2"></a>
 
-### Quay một cú máy liên tục (1)
+### Quay một cú máy liên tục (2)
 
 ### No. 1: Cơ Cấu Đồng Hồ Steampunk — Một Cú Máy 30 Giây
 
@@ -488,6 +488,26 @@ Một chuỗi 3D mô hình thu nhỏ phong cách steampunk dài 30 giây với c
 
 ```text
 Một chuỗi motion-graphics 3D cao cấp, đậm chất điện ảnh, dài 30 giây theo phong cách steampunk tinh tế và mô hình thu nhỏ vintage, với chuyển động máy quay xoay quanh mượt mà và xuyên qua liên tục. [0-10s] Cận cảnh macro mặt đồng hồ đồng thau cổ, dần dần bung ra từng lớp thành các vòng bánh răng xoay ăn khớp và làn sương thể tích. Máy quay xuyên xuống qua các bánh răng; một chiếc máy bay cánh vỗ cơ khí (ornithopter) xoáy bay lên từ một hẻm núi thu nhỏ chất đầy những cuốn sách cũ sờn rách. [10-20s] Máy quay lướt tới bám theo chiếc máy bay cánh vỗ, xuyên liền mạch vào một chiếc zoetrope đồng thau chạm trổ đang quay tít chiếu ra ánh sáng hình những con ngựa cơ khí phi nước đại. Ánh sáng ấy bật ra và khung cảnh biến thành một chiếc cáp treo đồng thau lơ lửng trên đường ray đồng lấp lánh băng qua một khu rừng bánh răng, tắm trong ánh sáng giờ vàng đầy chất điện ảnh. [20-30s] Máy quay lia xuống một cách thanh thoát; bên dưới hiện ra một chiếc thuyền buồm gỗ cơ cấu đồng hồ tinh xảo rẽ những con sóng xanh thẫm có kết cấu như thủy tinh, những con sóng ấy hóa thành một vầng trăng khổng lồ phát sáng với bóng dáng những nhà thám hiểm cầm đèn lồng băng qua một sống núi vân pha lê dưới trời sao. Máy quay xoáy mượt mà ngược trở lại qua những đám mây huyền ảo về với mặt đồng hồ đồng thau đang tích tắc. Kết cấu cơ khí siêu thực, tông đồng thau và vàng đậm đà, độ sâu trường ảnh nông đầy chất điện ảnh, chuyển động máy quay xuyên qua mượt mà liền mạch, không khí phiêu lưu kỳ ảo hùng tráng.
+```
+
+### No. 2: Từ la bàn đồng trên lòng bàn tay lùi ra sống núi lúc bình minh
+
+- **Category:** `Quay một cú máy liên tục`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `vi`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+Một cú dolly lùi liên tục trong tám giây, từ la bàn đồng trên lòng bàn tay mở đến người đi bộ trên sống núi lúc bình minh. Ở 0,8 giây la bàn chiếm tiền cảnh; đến 7,2 giây người đi bộ nhỏ trước dãy núi, và cảnh rộng cuối dừng ổn định.
+
+#### Prompt
+
+```text
+Bắt đầu cận cảnh một la bàn đồng trong lòng bàn tay mở, rồi dolly lùi để lộ người đi bộ trên sống núi lúc bình minh. Một chuyển động máy liên tục, kết thúc bằng cảnh rộng ổn định. Gió, chim ở xa.
 ```
 
 <a id="category-3"></a>

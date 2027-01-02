@@ -4,7 +4,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub stars](https://img.shields.io/github/stars/AtlasCloudAI/awesome-seedance-2.5-prompts-skills?style=social)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/pulls)
-[![Prompts](https://img.shields.io/badge/prompts-150%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
+[![Prompts](https://img.shields.io/badge/prompts-151%2B-blue.svg)](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills)
 
 A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improves prompts, plans and reviews storyboards when needed, and generates controllable video. It uses Seedream 5.0 Pro for storyboard images and Seedance 2.0 as the current executable video default, switching to Seedance 2.5 only when the selected provider exposes it.
 
@@ -173,9 +173,9 @@ Every prompt record keeps its category, source platform, author, source link, in
 
 | Metric | Count |
 |--------|-------|
-| Total Prompts | **150** |
+| Total Prompts | **151** |
 | Categories | **33** |
-| Preview Videos | **50** |
+| Preview Videos | **51** |
 | Last Updated | **2027-01-02** |
 
 <a id="featured-prompts"></a>
@@ -404,7 +404,7 @@ A bright, colorful commercial style with fruity cookies as the hero, in four fla
 
 
 - [`Match-Cut & Creative Effects`](#category-1): **1**
-- [`One-Take Cinematography`](#category-2): **1**
+- [`One-Take Cinematography`](#category-2): **2**
 - [`Multi-Image Reference`](#category-3): **3**
 - [`Video Editing`](#category-4): **2**
 - [`Reference-Guided Tutorial`](#category-5): **1**
@@ -468,7 +468,7 @@ A fast-paced, cinematic Match-cut short film synced to a driving electronic beat
 
 <a id="category-2"></a>
 
-### One-Take Cinematography (1)
+### One-Take Cinematography (2)
 
 ### No. 1: Steampunk Clockwork — 30s One-Take
 
@@ -488,6 +488,26 @@ A 30-second steampunk miniature 3D sequence with continuous orbiting, pass-throu
 
 ```text
 A high-end, deeply cinematic 30-second 3D motion-graphics sequence in refined steampunk and vintage-miniature style, with continuous fluid orbiting and pass-through camera moves. [0-10s] Macro close-up of an antique brass clock face that unfolds layer by layer into meshing rotating gear rings and volumetric fog. The camera pierces down through the gears; a mechanical ornithopter spirals up from a miniature canyon of stacked weathered old books. [10-20s] The camera glides forward tracking the ornithopter, seamlessly passing into a fast-spinning ornate brass zoetrope projecting galloping mechanical-horse light. The light leaps out and the scene becomes a brass floating cable car on glimmering copper rails through a forest of gears, bathed in cinematic golden-hour light. [20-30s] The camera pans elegantly down; below appears an exquisite clockwork wooden sailing ship cutting deep-blue glass-textured waves, which morph into a glowing giant moon with lantern-holding explorer silhouettes trekking a crystal-vein ridge under stars. The camera spirals smoothly back through ethereal clouds to the ticking brass clock face. Hyper-real mechanical textures, rich brass and gold tones, cinematic shallow depth of field, smooth seamless pass-through camerawork, epic fantastical adventure atmosphere.
+```
+
+### No. 2: From a brass compass to a sunrise ridge in one continuous pullback
+
+- **Category:** `One-Take Cinematography`
+- **Source:** `community`
+- **Author:** Seedance AI (@maomaotocome)
+- **Language:** `en`
+- **Video:** [View](https://seedanceai.dev/media/samples/seedance-camera-25.mp4)
+
+<video src="https://seedanceai.dev/media/samples/seedance-camera-25.mp4" controls muted playsinline width="720"></video>
+
+#### Description
+
+One continuous eight-second dolly back from a brass compass in an open palm to a hiker on a sunrise ridge. At 0.8s the compass fills the foreground; at 7.2s the hiker is small against the mountains, and the wide shot settles.
+
+#### Prompt
+
+```text
+Start close on a brass compass in an open palm, then dolly back to reveal a hiker on a ridge at sunrise. One continuous move that ends on a stable wide shot. Wind, distant birds.
 ```
 
 <a id="category-3"></a>

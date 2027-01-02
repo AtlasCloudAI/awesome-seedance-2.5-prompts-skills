@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "fr",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "D'une boussole en laiton à une crête au lever du soleil en un seul recul",
+    "description": "Un travelling arrière continu de huit secondes, d'une boussole en laiton dans une paume ouverte jusqu'à un randonneur sur une crête au lever du soleil. À 0,8 s la boussole occupe l'avant-plan ; à 7,2 s le randonneur est petit face aux montagnes, et le plan large final se stabilise.",
+    "prompt": "Commence en gros plan sur une boussole en laiton dans une paume ouverte, puis travelling arrière pour révéler un randonneur sur une crête au lever du soleil. Un seul mouvement continu qui se termine sur un plan large stable. Vent, oiseaux au loin.",
+    "category": "Cinématographie en plan-séquence",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "fr",
+    "featured": false
   }
 ]

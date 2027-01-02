@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "ja",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "掌の真鍮コンパスから日の出の尾根へ一気に引く",
+    "description": "開いた掌の真鍮コンパスから、日の出の尾根に立つハイカーまで、8秒の連続ドリーバック。0.8秒でコンパスが前景を占め、7.2秒ではハイカーが山並みの前で小さくなり、最後のワイドは止まって落ち着く。",
+    "prompt": "開いた掌の中の真鍮コンパスのクローズアップから始め、ドリーバックして日の出の尾根に立つハイカーを見せる。一つの連続した動きで、安定したワイドショットで終わる。風、遠くの鳥。",
+    "category": "ワンテイク撮影",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "ja",
+    "featured": false
   }
 ]

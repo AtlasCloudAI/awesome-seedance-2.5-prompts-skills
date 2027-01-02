@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "th",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "ดอลลี่ถอยจากเข็มทิศทองเหลืองสู่สันเขาพระอาทิตย์ขึ้นในช็อตเดียว",
+    "description": "ดอลลี่ถอยต่อเนื่องแปดวินาที จากเข็มทิศทองเหลืองในฝ่ามือที่แบออก ไปสู่นักเดินป่าบนสันเขาตอนพระอาทิตย์ขึ้น วินาทีที่ 0.8 เข็มทิศเต็มเฟรมหน้า และวินาทีที่ 7.2 นักเดินป่าตัวเล็กเมื่อเทียบกับภูเขา ช็อตกว้างสุดท้ายหยุดนิ่ง",
+    "prompt": "เริ่มที่ภาพใกล้ของเข็มทิศทองเหลืองในฝ่ามือที่แบออก แล้วดอลลี่ถอยเพื่อเผยนักเดินป่าบนสันเขาตอนพระอาทิตย์ขึ้น การเคลื่อนกล้องเดียวที่ต่อเนื่อง และจบที่ภาพกว้างที่นิ่ง เสียงลม เสียงนกไกลๆ",
+    "category": "การถ่ายทำแบบวันเทค",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "th",
+    "featured": false
   }
 ]

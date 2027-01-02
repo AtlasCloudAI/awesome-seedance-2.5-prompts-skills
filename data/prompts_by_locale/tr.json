@@ -2467,5 +2467,21 @@
     "source_link": "",
     "language": "tr",
     "featured": false
+  },
+  {
+    "id": "sd25cam_025",
+    "sort_order": 3521,
+    "title": "Pirinç pusuladan gün doğumu sırtına tek sürekli geri çekiliş",
+    "description": "Açık avuçtaki pirinç pusuladan gün doğumunda sırttaki bir yürüyüşçüye sekiz saniyelik kesintisiz dolly back. 0,8 saniyede pusula ön planı doldurur; 7,2 saniyede yürüyüşçü dağların önünde küçüktür ve son geniş plan durup oturur.",
+    "prompt": "Açık bir avuçtaki pirinç pusulanın yakın planıyla başla, sonra gün doğumunda bir sırtta duran yürüyüşçüyü göstermek için geriye dolly yap. Kararlı bir geniş planda biten tek sürekli hareket. Rüzgar, uzaktaki kuşlar.",
+    "category": "Tek çekimde sinematografi",
+    "video_url": "https://seedanceai.dev/media/samples/seedance-camera-25.mp4",
+    "reference_images": [],
+    "author_name": "Seedance AI (@maomaotocome)",
+    "author_link": "https://seedanceai.dev/",
+    "source_platform": "community",
+    "source_link": "https://seedanceai.dev/seedance-2-5-prompt-guide#task-camera-25",
+    "language": "tr",
+    "featured": false
   }
 ]
